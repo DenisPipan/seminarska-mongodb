@@ -1,0 +1,124 @@
+[{
+	"_id": {
+		"$oid": "6b1f1562ef893bd71643c8c7"
+	},
+	"video_id": "v01",
+	"naslov": "Poročila ob 9h (8. 12. 2026)",
+	"datum": "2026-12-08",
+	"vrsta": "poročilo",
+	"vir": "RTV Slovenija",
+	"povezava": "https://365.rtvslo.si/arhiv/porocila/175270903",
+	"trajanje_min": 9,
+	"opis": "Jutranja TV poročila: volitve ministrskega predsednika Saške-Anhalta in AfD, ameriški ultimat o financiranju vlade, napetosti med Rusijo in Evropo, prestop poslanke v SDS, podražitev goriv, poraz rokometašic na EP in premiera predstave Changes.",
+	"kljucne_besede": [
+		"stranka",
+		"deželjen",
+		"nasilje",
+		"poslanski",
+		"magdeburg",
+		"saška",
+		"predsednik",
+		"igra",
+		"zigmund",
+		"članica"
+	],
+	"teme": [
+		"politika",
+		"mednarodni odnosi in vojna",
+		"šport",
+		"gledališče in likovna umetnost"
+	]
+},
+{
+	"_id": {
+		"$oid": "6b1f1562ef893bd71643c8c8"
+	},
+	"video_id": "v02",
+	"naslov": "Poročila ob 9h (11. 12. 2026)",
+	"datum": "2026-12-11",
+	"vrsta": "poročilo",
+	"vir": "RTV Slovenija",
+	"povezava": "https://365.rtvslo.si/arhiv/porocila/175271710",
+	"trajanje_min": 10,
+	"opis": "Jutranja TV poročila: vremenska napoved za konec tedna, novi izraelski premier Gadi Eisenkot, hiša Hospic na Sveti Gori, monografija o Floriančičevem zemljevidu Kranjske in smučarski skoki v Titisee-Neustadtu.",
+	"kljucne_besede": [
+		"hospic",
+		"zemljevid",
+		"palijativen",
+		"floriančič",
+		"vreme",
+		"izraelski",
+		"čakati",
+		"trening",
+		"mreža",
+		"temperatura"
+	],
+	"teme": [
+		"zdravstvo in socialna oskrba",
+		"vreme",
+		"mednarodni odnosi in vojna",
+		"kulturna dediščina in zgodovina",
+		"šport"
+	]
+},
+{
+	"_id": {
+		"$oid": "6b1f1562ef893bd71643c8c9"
+	},
+	"video_id": "v03",
+	"naslov": "Mestne promenade: Slovenske Konjice",
+	"datum": "2026-11-24",
+	"vrsta": "dokumentarni film",
+	"vir": "RTV Slovenija",
+	"povezava": "https://365.rtvslo.si/arhiv/mestne-promenade/175094626",
+	"trajanje_min": 26,
+	"opis": "Dokumentarni kulturni potopis po Slovenskih Konjicah: legenda o sv. Juriju in zmaju, staro trško jedro, muzeja, nadžupnijska cerkev sv. Jurija, Stari grad in Žička kartuzija.",
+	"kljucne_besede": [
+		"kartuzija",
+		"konica",
+		"koniški",
+		"žički",
+		"stoletje",
+		"star",
+		"konj",
+		"cerkven",
+		"konjica",
+		"grad"
+	],
+	"teme": [
+		"kulturna dediščina in zgodovina",
+		"sakralna arhitektura in religija",
+		"mesto in urbanizem"
+	]
+},
+{
+	"_id": {
+		"$oid": "6b1f1562ef893bd71643c8ca"
+	},
+	"video_id": "v04",
+	"naslov": "Mestne promenade: Gorica in Nova Gorica",
+	"datum": "2026-11-07",
+	"vrsta": "dokumentarni film",
+	"vir": "RTV Slovenija",
+	"povezava": "https://365.rtvslo.si/arhiv/mestne-promenade/175180136",
+	"trajanje_min": 49,
+	"opis": "Dokumentarni potopis po Gorici in Novi Gorici ob Evropski prestolnici kulture: goriški grad, stolnica, Travnik, slovenska prisotnost v Gorici, Kostanjevica z grobnico Burbonov in Ravnikarjeva zasnova Nove Gorice.",
+	"kljucne_besede": [
+		"gorica",
+		"goriški",
+		"meja",
+		"stavba",
+		"mesto",
+		"vojna",
+		"stoletje",
+		"likoven",
+		"trg",
+		"slovenec"
+	],
+	"teme": [
+		"meja in slovenska manjšina",
+		"mesto in urbanizem",
+		"kulturna dediščina in zgodovina"
+	]
+}]
+

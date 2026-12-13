@@ -1,0 +1,1402 @@
+[
+  {
+    "video_id": "v03",
+    "sentence_id": 1,
+    "besedilo": "Lepo pozdravljeni.",
+    "stevilo_besed": 2,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 2,
+    "besedilo": "Pred nami so kot na dlani Slovenske konjice, star štajerski trg, ki je danes mesto in sedež občine.",
+    "stevilo_besed": 18,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 3,
+    "besedilo": "Sprehod nas bo popeljal po poti kulturne dediščine, tako v mestu kot v okolici, saj sta bila v zgodovini neločljivo povezana.",
+    "stevilo_besed": 21,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 4,
+    "besedilo": "Skupaj se odpravimo na pot.",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 5,
+    "besedilo": "Slovenske konjice ležijo v Dravinski dolini pod Konjiško goro in v zavetju Pohorja, kjer je stoletja potekala osrednja štajerska prometna povezava, kar je naselju dajalo pomembnost in bilo temelj za njegov razvoj.",
+    "stevilo_besed": 32,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 6,
+    "besedilo": "Cerkev, ki je bila sedež prafare in grad, ki je bil sedež gospodstva, sta prvič omenjena v 12. stoletju.",
+    "stevilo_besed": 19,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 7,
+    "besedilo": "Sočasno pa se je razvijalo tudi naselje.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 8,
+    "besedilo": "Nekdanjemu imenu konjice so po prvi svetovni vojni dodali še slovenske.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 9,
+    "besedilo": "Prej, zaradi tamkajšnjega njemškega prebivalstva in medsebojnih odnosov, to ne bi bilo mogoče.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 10,
+    "besedilo": "V konjiškem mestnem grbu je beli kon na rdečem ščitu.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 11,
+    "besedilo": "V kraju pa lahko vidimo več kiparskih upodobitev te plemenite živali.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 12,
+    "besedilo": "Ime konjice skriva besedo kon.",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 13,
+    "besedilo": "Podobe konjev pa srečamo tudi v mestu.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 14,
+    "besedilo": "Tako je praktično na vsakem koraku.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 15,
+    "besedilo": "Na sprehodu čez mestno jedro srečamo konja.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 16,
+    "besedilo": "Tako imamo v namestnem trgu kip ženske na konju.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 17,
+    "besedilo": "Potem imamo tale most z štirimi konji.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 18,
+    "besedilo": "Potem Kalinov kon in v parku podvorcem Trebnik še ženska in kon.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 19,
+    "besedilo": "In skratka res na vsakem koraku nas spremlja ta kon, ki je ne samo preko svetega jurja in legende povezan pravzaprav za zgodovino konjic.",
+    "stevilo_besed": 24,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 20,
+    "besedilo": "Torej, konjice so vedno imele pomemben, prometno tržni značaj.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 21,
+    "besedilo": "Ob tej glavni cesti, torej Dunaj Trst, so se kočijaži konji pogosto ustavljali tukaj, delali preoprege, se odpočili.",
+    "stevilo_besed": 18,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 22,
+    "besedilo": "In zato direktno iz tega izhaja to naše ime.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 23,
+    "besedilo": "Nedalet stran od starega mestnega jedra, pa lahko na simbole način seveda srečamo domačina, pesnika Ivana Minatija.",
+    "stevilo_besed": 17,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 24,
+    "besedilo": "Ja, tako je.",
+    "stevilo_besed": 3,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 25,
+    "besedilo": "Zgodba Ivana Minatija je posebna zgodba.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 26,
+    "besedilo": "Mi rečemo posebna ljubezenska zgodba.",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 27,
+    "besedilo": "Namreč Ivan Minatija je bil rojen v slovenskih konicah in tisto znano pesem, ki jo je napisal, nekoga moraš imeti rad.",
+    "stevilo_besed": 21,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 28,
+    "besedilo": "Konjičani radi rečemo, da je mogoče malo imel v mislih tudi naše slovenske konice, ko jo je napisal.",
+    "stevilo_besed": 18,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 29,
+    "besedilo": "Zadnja leta je tudi zelo veliko časa preživel tukaj s svojo soprogo, lojzko špacapanj, bil razglašen za častnega občana, občine slovenske konice.",
+    "stevilo_besed": 22,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 30,
+    "besedilo": "In tako smo bomo v mestu posvetili tip, lahko se pa tudi sprehoditi po Minatijevih stopinjah in gre za eno tako lepo doživljajsko vodenje skozi slovenske konice.",
+    "stevilo_besed": 27,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 31,
+    "besedilo": "Nostanek starih mestnih jederi je večkrat povezan z legendami.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 32,
+    "besedilo": "Je tako tudi v konicah?",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 33,
+    "besedilo": "Ja, tako je, seveda tudi v konicah, ker nekaj imamo legend v našem mestu, v mestu v objemu žlahnih zgod. No in tista najbolj znana, ki jo pripovedujejo naše babice, pa tudi vsi koničan jo zelo dobro poznamo, pa je povezana z zmajem, ki je živel v koniški gori, v velikem jezeru in pogosto ustrahoval koničanje s svojim rjovenjem.",
+    "stevilo_besed": 59,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 34,
+    "besedilo": "In seveda so se bali, da bi z repom, če bi zamahnil, lahko poplavil celo mesto.",
+    "stevilo_besed": 16,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 35,
+    "besedilo": "In tako so šli pred njegovo votlino in ga prosili, če bi morda lahko sklenili nekak pakt o sodelovanju.",
+    "stevilo_besed": 19,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 36,
+    "besedilo": "On je rekel, seveda ni problema, ampak vsako leto pred mojo votlino pripelite šest devic, pa boste imeli mir pred mano.",
+    "stevilo_besed": 21,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 37,
+    "besedilo": "Ko je prišla vrsta na grofovo hči Maretico, je v mesto prijezdil hrabri Vites Juri na Belen Konju, se je seveda spopadel zmajem, ga vbil, rešil, tako device pred podobnimi vsodami v prihodnje in pa seveda koničanem zagotovil mir.",
+    "stevilo_besed": 39,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 38,
+    "besedilo": "In v zahvalu je dobil grofovo hči Maretico za ženo.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 39,
+    "besedilo": "Cerko v trgu pa so poimenovali Cerko Svetega Jurija.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 40,
+    "besedilo": "Staro trško jedro konic zaznamuje posebnost, ki povezuje grajeni prostor z naravo.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 41,
+    "besedilo": "Posredini trga namreč teče potok, ki deli trg na dva dela.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 42,
+    "besedilo": "Oba pa hkrati povezuje znamenje Svetega Florijana, priprašnika predpožari in zavetnika gasilcev.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 43,
+    "besedilo": "Lahko rečemo, da je postavitev kužnega znamenja res idealna, saj ima svetnik vodo za gašenje dobesedno kar pri roki.",
+    "stevilo_besed": 19,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 44,
+    "besedilo": "To znamenje in znamenje brezmadežne, prav tako v Starem trškem jedru, je izdelal domačin baročni kipar Fran Camlik, ki je bil v sredini 18. stoletja vidna koniška osebnost in lokalni sakralni umetnik.",
+    "stevilo_besed": 32,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 45,
+    "besedilo": "Koniški potok se imenuje Ribnica, saj izvira iz nekdanih ribnikov dvorca Trebnik.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 46,
+    "besedilo": "Ljudje pa so ga v zadnjem času poimenovali še z drugimi imeni.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 47,
+    "besedilo": "Trg je v osnovi srednjeviški, vendar njegova zasnova ni ravna, ampak poteka v rahlem zavoju.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 48,
+    "besedilo": "Večinoma eno nadstropne hiše nekdanih trgovcev in obrtnikov so na ulično stran obrnjene širšo fasado in si sledijo v neprekinjenem nizu.",
+    "stevilo_besed": 21,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 49,
+    "besedilo": "Pročelja hiš z različnimi slagovnimi odtenki 19. stoletja so nastala na novo po velikem požaru in so do danes ohranila svojo plemenito podobo.",
+    "stevilo_besed": 23,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 50,
+    "besedilo": "Iz dnje lahko razbiramo, da so znali naši predniki spretno in z veliki mestetskim občutkom ustvariti poenoten vides sicer raznolikih stavb.",
+    "stevilo_besed": 21,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 51,
+    "besedilo": "V mestu si lahko ogledamo tudi dva manjša muzeja, zbirko vojaških predmetov avstro-ogarskega obdobja in muzej gasilstva Dravinske doline.",
+    "stevilo_besed": 20,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 52,
+    "besedilo": "Prva je zasebna zbirka Roberta Vrička, ki jo zaznamuje velika raznovrstnost muzejskih predmetov.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 53,
+    "besedilo": "Ti na različne načine pričajo o obdobju skupne cesarske države in v sodah naših prednikov.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 54,
+    "besedilo": "Prevladujejo predmeti iz Prve svetovne vojne, kot so sablje, čelade, pokrivala, medalje, razglednice, fotografije in skupanine z soške fronte.",
+    "stevilo_besed": 19,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 55,
+    "besedilo": "Ob njih si lahko ogledamo še druge kulturno-zgodovinske predmete, povezane z domačimi slovenskimi konicami.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 56,
+    "besedilo": "Del zbirke pa je posvečen nekdani o skotirni železnici, ki je vozila na relaciji polčane slovenske konice z reče.",
+    "stevilo_besed": 19,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 57,
+    "besedilo": "Prostovoljno gasilsko društvo slovenske konice, ustanovljeno leta 1873, se ponaša zelo bogato zgodovino in najobsežnejšo gasilsko muzejsko zbirko na Slovenskem.",
+    "stevilo_besed": 20,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 58,
+    "besedilo": "Dediščino gasilstva v mestu in Dravenski dolini v več sklopih predstavljajo gasilska oprema, aparati in orodje, uniforme, pokrivala in odlikovanja, ter dokumentarna zbirka s trokovno literaturo, kronikami in fotografijami.",
+    "stevilo_besed": 29,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 59,
+    "besedilo": "Častno mesto v zbirki imajo tudi upodobitve zavetnika Svetega Florijana.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 60,
+    "besedilo": "Gasilski muzej ima ob ohranjanju dediščine z tega področja tudi poseben pedagoški pomen, saj k temu plemenitemu poslanstvu spodbuja tudi mlajše rodove.",
+    "stevilo_besed": 22,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 61,
+    "besedilo": "Sveti Juri je po legendi rešitelj trga, zato so mu posvetili župnisko cerkev.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 62,
+    "besedilo": "Vsako leto pa ob njegovem godu, to je konec aprila, pripravijo tudi Jurje Vanje.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 63,
+    "besedilo": "Gre za tradicionalen kulturno-državni dogodek, s katerim uživijo staromestno jedro in spomnijo na lokalno dediščino.",
+    "stevilo_besed": 16,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 64,
+    "besedilo": "Povorka zgodbo krene skozi starotržko jedro do prireditvenega prostora, kjer si je na stojnicah možno ogledati rokodelsko in kulinarično ponudbo.",
+    "stevilo_besed": 20,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 65,
+    "besedilo": "Jurje Vanje spremlja še več drugih dogodkov, ki želijo povezati tradicijo in sodobnost, ter privabijo obiskovalce iz domačega mesta in od drugot.",
+    "stevilo_besed": 22,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 66,
+    "besedilo": "Osrednja spomenika v slovenskih konicah, ki sta ključna za zgodovino mesta in kaže ta tudi največjo umetniško pričevalnost, sta nadžupnijska cerkev Sv. Jurja in stari koniški grad.",
+    "stevilo_besed": 27,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 67,
+    "besedilo": "Grad se je žal ohranil le v razvalinah.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 68,
+    "besedilo": "Cerkev pa je pomemben spomenik naše kulturne dediščine.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 69,
+    "besedilo": "Cerkev urbanistično zaznamuje iztek starega tržkega jedra in ima izpostavljeno lego na nizki uspetini.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 70,
+    "besedilo": "Krona je omogočen visok zvonik, ki še danes daje vedutni povdarek celotnemu mestu.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 71,
+    "besedilo": "Pomembno cerkveno središče se je tu razvijalo od romanike.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 72,
+    "besedilo": "Bistvene ohranjene arhitekturne sestavine pa so iz obdobji gotike in baroka.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 73,
+    "besedilo": "Prezbiteri so kot čuvaji obstopili visoki in stopnjevani gotski oporniki.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 74,
+    "besedilo": "Pred srednjeveško stavbo pa so strške strani v baroku dodali veliko centralno zasnovano kapelo s konkavno oblikovanjem ostenjem, spilastri in svetlobnico.",
+    "stevilo_besed": 21,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 75,
+    "besedilo": "Videli smo, da v arhitekturi konjiške cerkve so bivata gotika in barok.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 76,
+    "besedilo": "To je razvidno tudi v njeni notranjosti, kjer lahko vidimo številne zanimive podrobnosti.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 77,
+    "besedilo": "Srednjeveška zasnova in podoba sakralnega ambijenta sta nastajali postopoma od 13. do 15. stoletja.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 78,
+    "besedilo": "Najprej so zgradili glavno cerkveno ladjo in ji na to dodali še stransko, ki je nižja in krajša.",
+    "stevilo_besed": 18,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 79,
+    "besedilo": "Poznaj je so pozidali tudi nov prezbiteri.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 80,
+    "besedilo": "Glavna ladja je bila prvotno ravno krita.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 81,
+    "besedilo": "Novo, slogovno, estitsko podobo pa je v zadnjem desetletju 15. stoletja dalo obokanje.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 82,
+    "besedilo": "Pobudo zanje je dal župnik Valentin Fabri, ki ima v cerkvi tudi nagrobnik.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 83,
+    "besedilo": "Bil je izjemno pomembna cerkvena osebnost svoje dobe.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 84,
+    "besedilo": "Prošč in arhidiakon deloval je tudi v dobrli vasi in vuzenici, kjer je prav tako prenovil cerkvi.",
+    "stevilo_besed": 17,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 85,
+    "besedilo": "Delavnica je najverjetneje prišla iz avstrijskega štajerja.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 86,
+    "besedilo": "Značilnost konjiškega poznogodskega oboka pa je velika slikovitost z močnimi rebri, ki potekajo v polkrožnih zasnovah.",
+    "stevilo_besed": 16,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 87,
+    "besedilo": "Odsekani pari reber segajo celo v cerkveni prostor.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 88,
+    "besedilo": "Obok sloni na močnih, notranjih, predrtih opornikih.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 89,
+    "besedilo": "Sklepnik na oboku pa kaže Fabrijo grb znakovalom in kladivom.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 90,
+    "besedilo": "Sočasno z obokanjem so postavili tudi pevski kor in oblikovali slavolok.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 91,
+    "besedilo": "Cerkvena oprema se je skozi stoletja spreminjala, saj so celoto večkrat prenovili in na novo opremili.",
+    "stevilo_besed": 16,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 92,
+    "besedilo": "Istopajoča pa je Rožnovenska kapela, ki je pravi baročni biser iz sredine 18. stoletja.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 93,
+    "besedilo": "Centralni prostor je pokrit skupolo in je v celoti poslikan.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 94,
+    "besedilo": "Avtor fresk je rogaški baročni slikar Anton Jožef Lerhinger, ki je v naslikanjih štukaturnih okvirjih upodobil prizore iz Marijinega življenja.",
+    "stevilo_besed": 20,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 95,
+    "besedilo": "Pod njimi pa personifikacije letnih časov.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 96,
+    "besedilo": "V kapeli so trije oltarji.",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 97,
+    "besedilo": "Glavni je posvečen Rožnovenski Mariji, stranska pa Miklaužu in Frančišku Ksaverju.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 98,
+    "besedilo": "Avtorja stranskih oltarjev, zasnovanih kot par, sta slovengraška baročna umetnika, ki par Janez Juri Mersi in slikar Janez Andrej Štraus.",
+    "stevilo_besed": 20,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 99,
+    "besedilo": "Koniški zvonik je med najvišjimi na Slovenskem.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 100,
+    "besedilo": "V njem pa se je ohranila tale stara ura.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 101,
+    "besedilo": "Podmerjala je čas koničanom, zvonovi nad njo pa so svojimi melodijami spremljali njihova življenja in raznovrstne crkvene in mestne dogodke.",
+    "stevilo_besed": 20,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 102,
+    "besedilo": "Zvonovi so ponoš vsake župnije in kraja.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 103,
+    "besedilo": "Tako je tudi v slovenskih konicah, kjer imajo spet mogočne nove oziroma obnovljene zvonove, ki jih je veselje poslušati.",
+    "stevilo_besed": 19,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 104,
+    "besedilo": "Med najvidnejšimi posvetnimi stavbami v mestu je župnišče, ki je nastalo v gotiki.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 105,
+    "besedilo": "Na glavnem pročelju pa kaže renesančne prvine in s svojo mogočnostjo priča o posebnem pomenu, ki ga je nikdaj imel koniški župnik.",
+    "stevilo_besed": 22,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 106,
+    "besedilo": "Notranjo z župnišča krasi lepo arkadno dvorišče.",
+    "stevilo_besed": 7,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 107,
+    "besedilo": "Za župniščem se razprostira park, skozi katerega pridemo do dvorca Trebnik.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 108,
+    "besedilo": "Na starejši osnovi je bil postavljen v 17. stoletju, poznaj je prezidan, danes pa ga sooblikujejo osrednji del z dvema kriloma in pristavo.",
+    "stevilo_besed": 23,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 109,
+    "besedilo": "Njegovi zadnji lastniki do konca druge svetovne vojne so bili Vindiš Greci.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 110,
+    "besedilo": "Nad mestom se dviga mogočna koniška gora, norobu katere so v 12. stoletju postavili grad, ki je bil eden izmed najstarejših pri nas.",
+    "stevilo_besed": 23,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 111,
+    "besedilo": "Romansko grajsko jedro so prezidali v gotiki in v renesansi.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 112,
+    "besedilo": "Tako razpotegnjen raščen grajski kompleks pa se je uvrščal med najmogočnejše in najlepše gradove daleč na okrog.",
+    "stevilo_besed": 17,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 113,
+    "besedilo": "Grad je imela v posesti več znanih plemiških rodbin, med njimi kot prvi znameniti gospodje koniški, ki so se trajno zapisali v srednjeveško zgodovino konic in na to prav tako pomembni Tatenbahi.",
+    "stevilo_besed": 32,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 114,
+    "besedilo": "Grad je bil poznaje opuščen in že v 18. stoletju je postal razvalina.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 115,
+    "besedilo": "V našem času so se domačini začeli še prav posebej zavedati pomena koniškega gradu.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 116,
+    "besedilo": "Očistili in zavarovali so njegove razvaline ter na novo pozidali peterokotni gotski stolb.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 117,
+    "besedilo": "Danes je to glavni vedutni povdarek gradu, ki je postavljen zdoljž grebena.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 118,
+    "besedilo": "Razvalina je dostopna in lahko se sprehodimo po nekdanih prostorih in občudujemo razsežnost kompleksa, mogočnost kamnitih zidov, prehode med stavbnimi deli ter, ne nazadnje, uživamo v razgledu na slovenske konice.",
+    "stevilo_besed": 30,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 119,
+    "besedilo": "Zaradi izjemne lege nad mestom in staro prometnico, je imel koniški grad nekdaj pomembno strateško in obrambno vlogo na prehodu proti žički kartuziji, nedalec stran od konic.",
+    "stevilo_besed": 27,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 120,
+    "besedilo": "Smo v odmakneni dolini Svetega Janeza in tu stoji žička kartuzija.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 121,
+    "besedilo": "Si predstavljate, da je bil pred stoleti tu eden najpomembnejših duhovnih in kulturnih centrov v Evropi?",
+    "stevilo_besed": 16,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 122,
+    "besedilo": "Morda ne verjamete, ampak je res.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 123,
+    "besedilo": "Žičko kartuzijo je kot prvo v Srednji Evropi okoli leta 1160 ustanovil štajerski mejni grof Otokar III Traungavec.",
+    "stevilo_besed": 18,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 124,
+    "besedilo": "Menjihi so prišli iz velike kartuzije v Franciji.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 125,
+    "besedilo": "Postopoma sta se povečala tako stavbni kompleks kot pomen žičke kartuzije, ki je bila v 14. stoletju sedež Nemške redovne province in na prehodu v 15. stoletje sedež generalnega priorja.",
+    "stevilo_besed": 30,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 126,
+    "besedilo": "Za kratek čas je torej postala osrednji samostan tega reda v evropskem prostoru.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 127,
+    "besedilo": "Stavbni razvoj velikega in slikovitega kompleksa je šel od romanike in gotike do baroka.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 128,
+    "besedilo": "Na to je samostan v poznem 18. stoletju ukinil cesar Jožev II.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 129,
+    "besedilo": "Po šest stoletjih obstoja je kompleks začel propadati in je naš čas dočakal v okrnjeni podobi.",
+    "stevilo_besed": 16,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 130,
+    "besedilo": "O izjemnem pomenu samostana pričajo tudi poročila o knjižnici.",
+    "stevilo_besed": 9,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 131,
+    "besedilo": "Veste se res veliko ukvarjali s žičkimi rugopisi in leta 2006 pripravili razstavo o njih v Narodni galeriji.",
+    "stevilo_besed": 18,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 132,
+    "besedilo": "Ja, žička kartuzija je s svojim velikim knjižnim bogatstvom pravzaprav bila gotovo, da je izjivalna.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 133,
+    "besedilo": "In vse skupaj je pa pravzaprav se pričelo pri tistem znamenitem citatu v poročilu Pavla Santonina, ki je konec maja leta 1487 v spremstvu škofa iz kraja Kaorle obiskal žičko kartuzijo in ga je potem sub prior tudi peljal v knjižnico, ki je bila v obokanem prostoru nad zakristijo v pritličju in mu je rekel, da imajo 2000 knjig.",
+    "stevilo_besed": 59,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 134,
+    "besedilo": "Jaz sem šla pa potem evidentirati, kakšne so signature na ohranjenih rukopisih in sem prišla na eni strani do spoznanja, da je bilo prav gotovo samo po signaturah več kot 2500 kodeksov, številke so tako visoke.",
+    "stevilo_besed": 36,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 135,
+    "besedilo": "In na drugi strani, da Santonino nikjer ne govori o tistih knjigah, ki so v priorjevi knjižnici, ki so v infirmariju, v dormitoriju, v posameznih celicah, niti v spodni kartuzi, se pravi v špitaliču, tako da številka ne samo 2000, ampak tudi 2500 je verjetno premejhna.",
+    "stevilo_besed": 46,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 136,
+    "besedilo": "Torej je bila to ena največjih knjižnic svoje dobe v Evropi?",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 137,
+    "besedilo": "Po mojih informacijah vsaj tisto, kar sem lahko prebrala, mislim, da v nobeni knjižnici okrog leta 1450, 1500, niso mogli v katalogu našteti toliko kodeksov.",
+    "stevilo_besed": 25,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 138,
+    "besedilo": "Ta knjižnica je presegala mrsikatero drugo, tako aristokratsko, kot tudi od velikih škofij, nadškofij in tako naprej.",
+    "stevilo_besed": 17,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 139,
+    "besedilo": "In na vse zadnje vatikanska knjižnica, po zaslugi papreža Nikolaja V, je v tistem času še le začela navstajati, takrat vatikanske knjižnice v takem pomenu in pregledu vsega, kar je bilo v teh stoletih krčanstva v Evropi, sploh še ni bilo.",
+    "stevilo_besed": 41,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 140,
+    "besedilo": "Postavili pa ste tudi razstavo o zgodovini Žičke kartuzije tukaj v samostanskih prostorih.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 141,
+    "besedilo": "Kaj ste želeli povdariti?",
+    "stevilo_besed": 4,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 142,
+    "besedilo": "Pravzaprav je povdarek bil na celoti.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 143,
+    "besedilo": "Do tega, da sem se vrnila tudi k legendi o ustanovitvi Žičke kartuzije.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 144,
+    "besedilo": "In ta zgodba, kako je bila ustanovljena Žička kartuzija, je čudovita pripoved o resničnem in tudi o izsanjanem religiozno-čustvenem svetu, ker se dogaja v tej pokrajini, kjer otokar, ustanovitelj Žičke kartuzije, tem vročem junijskem dnevu na lovu zaspi.",
+    "stevilo_besed": 39,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 145,
+    "besedilo": "In takrat mu zaradi lovcev, njegovih prijateljev, skoči v naročje zajček in otokar zavpije, zajč, gledaj no, zajč.",
+    "stevilo_besed": 18,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 146,
+    "besedilo": "In to je na vse zadnje mogoče tudi en spomin na to, da so v teh stoletjih ljudje obvladali veliko jezikov, popolnoma tekoče in da so spontano govorili v svojem jeziku.",
+    "stevilo_besed": 31,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 147,
+    "besedilo": "Torej otokar je govoril po slovensko.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 148,
+    "besedilo": "Zasnova Žičke kartuzije in vse nadaljnje gradnje so se prilagajale na ravni legi.",
+    "stevilo_besed": 13,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 149,
+    "besedilo": "Kompleks ima tlori strikotnika, znotraj katerega se teren dviguje, celoto pa zamejuje obzidje z obrambnimi stolpi, ker so samostano grožali turki in kmečki upori.",
+    "stevilo_besed": 24,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 150,
+    "besedilo": "Središče samostana je bila enoladiska redovna cirkov, ki kaže godsko podobo.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 151,
+    "besedilo": "Ob njej sta bila dva križna hodnika in značilni samostanski prostori.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 152,
+    "besedilo": "Kapiteljska dvorana, jedilnica, spalnica, posamezne meniške celice in še drugi, ki se niso ohranili.",
+    "stevilo_besed": 14,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 153,
+    "besedilo": "Centralno legov komplekso je imelo pokopališče z godsko kapelo vseh svetih, ki je ena iz medredkih ohranjenih prič nekdanjega samostanskega blišča in lepote.",
+    "stevilo_besed": 23,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 154,
+    "besedilo": "V spodnjem obzidanem traptu so bili različni gospodarski prostori, danes pa so tu muzejske zbirke.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 155,
+    "besedilo": "Še nekaj je dragoceno in zanimivo.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 156,
+    "besedilo": "Okolica Žičke kartuzije je do danes ostala neposeljena in je ohranila prvotno podobo tako imenovane kartuzijanske pokrajine.",
+    "stevilo_besed": 17,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 157,
+    "besedilo": "Na eni strani sveta samota in na drugi mestni vrvež nam vsem tako dobro znan.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 158,
+    "besedilo": "Nekdani samostan je danes zelo obiskan kulturni spomenik državnega pomena, ki ga obnavljajo in revitalizirajo z vrsto programov.",
+    "stevilo_besed": 18,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 159,
+    "besedilo": "Pri obnovi cerkve in njene strehe pa so arhitekti uporabili tudi sodobne estetsko-tehnološke rešitve.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 160,
+    "besedilo": "Kartuzije so bile navadno zasnovane dvodeljno, s čimer so geografsko in vsebinsko ločevali različne načine samostanskega življenja.",
+    "stevilo_besed": 17,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 161,
+    "besedilo": "Zgornji samostan je bil versko in intelektualno središče za menihe.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 162,
+    "besedilo": "Spodni v bližnjem špitaliču pa je bil gospodarsko središče za brate lajke.",
+    "stevilo_besed": 12,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 163,
+    "besedilo": "Tu so v 17. stoletju denimo ustanovili prvo steklarno na slovenskem.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 164,
+    "besedilo": "V špitaliču se je ohranila nekdanja redovna Marijina crkav, ki je v jedru romanska stavba.",
+    "stevilo_besed": 15,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 165,
+    "besedilo": "Prezentira nas ta neometana kamnita stena z oporniki in lesen strešni stolpič, posebej znamenit pa je glavni cerkveni portal izdobe romanike.",
+    "stevilo_besed": 21,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 166,
+    "besedilo": "Najbrž se sprašujete, kaj jem?",
+    "stevilo_besed": 5,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 167,
+    "besedilo": "To je znamenita kartuzijanska enolončnica, ki je značilna za te samostane.",
+    "stevilo_besed": 11,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 168,
+    "besedilo": "Danes jo pripravljajo tudi v Gastužu.",
+    "stevilo_besed": 6,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 169,
+    "besedilo": "V zgornjem samostanu Žičke kartuzije so goste sprejemali v Gastužu, ki je z letnico 1467 najstarejša gostilna na slovenskem.",
+    "stevilo_besed": 19,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 170,
+    "besedilo": "Nastavlje pa v kinitvih hospitala v spodnem samostanu v špitaliču.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 171,
+    "besedilo": "Današnjo podobo pa je dobil v 17. stoletju.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 172,
+    "besedilo": "Sodobra ponudba z rokodelskimi in zeliščarskimi izdelki v turistično-informacijski pisarni se navezuje na staro samostansko tradicijo.",
+    "stevilo_besed": 17,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 173,
+    "besedilo": "Kulinarika v Gastužu pa na nekdanje samostansko gostoljubje.",
+    "stevilo_besed": 8,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 174,
+    "besedilo": "S tem smo povezali duhovno in posvetno, preteklost in sedanjost.",
+    "stevilo_besed": 10,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v03",
+    "sentence_id": 175,
+    "besedilo": "Pozrečno!",
+    "stevilo_besed": 1,
+    "tip_teksta": "dokumentarni film",
+    "vir": "RTV Slovenija"
+  }
+]

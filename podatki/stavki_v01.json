@@ -1,0 +1,658 @@
+[
+  {
+    "video_id": "v01",
+    "sentence_id": 1,
+    "besedilo": "Dobro jutro.",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 2,
+    "besedilo": "Pozornost nemške javnosti je danes usmerjena v deželjni parlament Saške Anhalta, kjer se za položaj ministerskega predsednika poteguje deželjni prvak skrajno desne stranke Alternativa za Nemčijo, Urih Zigmund.",
+    "stevilo_besed": 28,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 3,
+    "besedilo": "Njegovi stranki, doslejo Magdeburgu, ni uspelo sestaviti deželjne vlade, do absolutne večine manjkajo trije poslanski sedeži.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 4,
+    "besedilo": "Zigmund računa, da mu bodo do položaja pomagali posamezni poslanci drugih strank.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 5,
+    "besedilo": "AFD bi lahko v Saški Anhaltu oblikoval manjšinsko vlado.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 6,
+    "besedilo": "Iz Magdeburga poroča Maja Derčar.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 7,
+    "besedilo": "Bo danes prvič v povojni zgodovini Nemčija dobila deželjnega ministerskega predsednika, enega od šestnaestih v Zvezni republiki, ki prihaja iz uradno delno ekstremistične stranke.",
+    "stevilo_besed": 24,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 8,
+    "besedilo": "V deželjnem parlamentu v Magdeburgu so mogoči trije krogi glasovanja.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 9,
+    "besedilo": "V prvih dveh je za izvolitev potrebna apsolutna večina.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 10,
+    "besedilo": "Po morebitnem neuspehu tudi v drugem krogu glasovanja se lahko stranke dogovorijo celo o novih volitvah, a to je malo verjetno, pravi politolog Roger Stoker.",
+    "stevilo_besed": 25,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 11,
+    "besedilo": "Po njegovem mnenju bi bil Zigmund lahko izvoljen, najpozneje v tretjem krogu z relativno večino.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 12,
+    "besedilo": "Na jem dritten valgang ponusim, kao deathog bada, ba si obljenja lepove in in pa pa vめて osnim wroteo karoze.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 13,
+    "besedilo": "Ogiba se, da bi Zigmunda lahko podporil nekdo iz vrst kanclerjeve CDU, ki je v Saški Anheltu močno razdeljena ali BSV, stranke leve populistke za revagen kneht.",
+    "stevilo_besed": 27,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 14,
+    "besedilo": "Stranke CDU, SPD, Zeleni, Levica in BSV se niso uspele poenotiti okrog nadstrankarskega kandidata, zato v tekmo brez možnosti za uspeh pošiljajo kar tri kandidatke.",
+    "stevilo_besed": 25,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 15,
+    "besedilo": "Toda, ali je v Saški Anhaltu sploh možno vladati brez AFD, ki je na septembrskih volitvah osvojila 44 odstotkov glasov?",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 16,
+    "besedilo": "Danes so mogoči različni scenariji.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 17,
+    "besedilo": "V Magdeburgu pričakujejo več tisoč protestnikov proti AFD.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 18,
+    "besedilo": "Če kongres ne bo odobril podaljšanja vladnega financiranja, bomo prekinili pomoč Ukrajini in umaknili ameriške note iz držav članic NATO.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 19,
+    "besedilo": "To je ultimat ameriškega predsednika, s katerim želi preprečiti za ustavitev delovanja vlade.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 20,
+    "besedilo": "Ta se bo sicer začela 11. decembra.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 21,
+    "besedilo": "Zakon o financiranju je lahko sprejeti les podporo obeh strank, pri čemer se bodo razmerjamo, čim med njima po nastopu novega sklica kongresa začetkom prihodnjega leta prevesila v prid demokratov.",
+    "stevilo_besed": 30,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 22,
+    "besedilo": "Napetosti med Rusijo in evropskimi državami se stopnjujejo.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 23,
+    "besedilo": "Nemčija naj bi po poročanju javnega medija VDR Kijevu že z januarjem omogočila dostop do veščevalnih podatkov za napade na tarče na ruskemu zemlju, česar uradni Berlin sicer še ni potrdil.",
+    "stevilo_besed": 31,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 24,
+    "besedilo": "V ameriški obveščevalni službi CIA med tem ocenjujejo, da bo za pogajanja odločilna letošnja zima.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 25,
+    "besedilo": "Iz Moskve, Helena Ponudič.",
+    "stevilo_besed": 4,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 26,
+    "besedilo": "Njemška obveščevalna služba naj bi po poročanju njemških medijev ustanovila enoto za določanje vojanških ciljev v Rusiji, njihove koordinate pa bi lahko Kijevu posredovala že z januarjem.",
+    "stevilo_besed": 27,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 27,
+    "besedilo": "Vlasti Germania naprejmo je svezana s celim navidenjem na teritoriji Rusije, to je tema priobrstaviti osobu okrasku.",
+    "stevilo_besed": 17,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 28,
+    "besedilo": "Med Moskvo in Kijevom se krepi tudi boj za ugodnejše pogajalska izhodišča.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 29,
+    "besedilo": "Ukrajina z napadi na ruskemu zemlju poskuša oslabiti gospodarsko in logistično zaledje ruske vojske.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 30,
+    "besedilo": "Za kažen pijedli rosijski udar je i bude zakonomirna vjetlata.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 31,
+    "besedilo": "I vse menšliša na teritoriji samoj Rosji točok, kudi b ne doletila naša ukrajinska spravodlivost.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 32,
+    "besedilo": "Rosija ne tliko vistojela, no i okrepla.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 33,
+    "besedilo": "Odsudi i tyšči sankcij, i razvijazanoje protiv nas vajna, kateroje istinne agresori, podžigatelje vajni, veduć čujmi rukami.",
+    "stevilo_besed": 17,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 34,
+    "besedilo": "V Vašingtonu pa ocenjujejo, da ruski predsednik iz lasnih obveščevalnih virov dobiva ugodnejšo sliko razmerna bojišču od dejanske.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 35,
+    "besedilo": "Putin je vsega promilio, da to je vse, da ukrajinske ukrajinske spravljene.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 36,
+    "besedilo": "A, kako to ne skoče, mislim, da je to vsega, da mora vsega, da mora vsega, da mora vsega diplomatikih opština, da mora mora vsega.",
+    "stevilo_besed": 25,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 37,
+    "besedilo": "Čitajem, što gospodin Rekljev može obladati kartini, kateri ne zavsem sotvedstvijoj zdajnosti na zemlji.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 38,
+    "besedilo": "V sporedno se vsem bolj zaostruje, tudi vprašanje varnosti na Baltiku v Estoniji pa znova omenjajo možnost omejitve plavbe.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 39,
+    "besedilo": "Za Moskvo bi poseg, ko eno ključnih zunanje trgovinskih poti, pomenil dodatno stopnjevanje napetosti, zvezo NATO, še dodajejo v Kremlju.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 40,
+    "besedilo": "Nekdanja vodja poslanske skupine resnica Katja Kokod bo po neuradnih informacijih portala Siol postala članica poslanske skupine SDS-a.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 41,
+    "besedilo": "Novico naj bi naznanili že danes.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 42,
+    "besedilo": "Že si noči je namreč sporočila, da gre iz podružnice v centralo in da ne bo večjih sprememb.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 43,
+    "besedilo": "Kokod po neuradnih informacijah ne bo postala članica stranke SDS, ta pa se bo s prihodom nove poslanke po številu poslancev izenačila z največjo poslansko skupino stranke Gibanje svoboda.",
+    "stevilo_besed": 29,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 44,
+    "besedilo": "Pogonska goriva so se podražila.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 45,
+    "besedilo": "Na benzinskih črpalkah zunaj avtoceste treba od polnoči za litr 95 oktanskega benzina od šteti 3,3 centa več.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 46,
+    "besedilo": "Podražila sta se tudi dizelsko gorivo in kurilno olje in sicer za 20 tinki centa.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 47,
+    "besedilo": "Vlada trošarin ni spremenjala, nove cene pa bodo veljale do prihodnjega torka.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 48,
+    "besedilo": "Šport, slovenske rokometašice, so skupinski del evropskega prvenstva sinoči končale s porazom proti Črnogorka z 31 proti 29.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 49,
+    "besedilo": "Po zmagi mačark nad Islandkami za 11 golov je postalo jasno, da je bila to njihova zadnja tekma na tem prvenstvu.",
+    "stevilo_besed": 21,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 50,
+    "besedilo": "Tomaš Košca.",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 51,
+    "besedilo": "Črnogora je pritistila na vso moč že od prve minute.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 52,
+    "besedilo": "Predvsem pa so imeli slovenke ogromno težav z vratarko Armela Tingre, ki je niso uspeli premagati praktično z nobenega položaja.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 53,
+    "besedilo": "Đuržina Javkovič, ki je izstopala v napadu, je v 12 minuti povišela že na 7 proti 2.",
+    "stevilo_besed": 17,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 54,
+    "besedilo": "Dijana Mugoša je pet minut pred koncem prvega polčasa prednost povečala na 8.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 55,
+    "besedilo": "Naše so bile na odločilni tekmi za napredovanje brez pravega odgovora na igro na Sprotnic.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 56,
+    "besedilo": "Tudi v drugem polčasu ne.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 57,
+    "besedilo": "Tudi potem, ko je bila izključena organizatorka igre Mateja Šošo in so Črnogorke z napakami našim ponujale priložnost ne.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 58,
+    "besedilo": "V končnici so se naše vendarle nekoliko približale in iztržile, glede na potek igre, relativno nizek poraz za dva gola.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 59,
+    "besedilo": "Na žalost, nismo bili danes dovolj močni.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 60,
+    "besedilo": "Začeli smo preslabo in Črnogorke so to dobro izkoristile.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 61,
+    "besedilo": "V drugem polčasu smo se uspeli vrniti, ampak nedovolj zmanjkalo nam je moči.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 62,
+    "besedilo": "Mislim, da smo res pokazali eno borbo, ampak na koncu žal se ni išlo čist po naših načrtih.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 63,
+    "besedilo": "Približale smo se, naredile tiste tehničke napake, ki so nastale na koncu tudi za točko.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 64,
+    "besedilo": "Ja, zdaj je težko še kaj druzga povedati, skreno.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 65,
+    "besedilo": "V prešednovem gledališču Kran so v soboto v sodelovanju z Ljubljansko dramo uprizolili dramsko besedilo Changes.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 66,
+    "besedilo": "Sodobne nemške dramatičarke ima je zade, ki v ospredje postavlja številne pareče sodobne družbene teme, kot so denimo nasilje in zaščita žrtev, politično izsiljevanje in nezmožnost empatije.",
+    "stevilo_besed": 27,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 67,
+    "besedilo": "Jutri bo predstava doživela premjero tudi v Ljubljanski drami.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 68,
+    "besedilo": "Več Marjan Ravnjak.",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 69,
+    "besedilo": "Izjemno kompleksna uprizoritev v režiji Jana Karmelja, ki se tudi tokrat, podobno kot že pri predhodnih postavitvah, poslužuje tehnologije.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 70,
+    "besedilo": "Igravci in igravke med tem, ko ne igrajo, upravljajo z dvema kamerama, ki snemata so igravce v živo, kar omogoča dekonstrukcijo resničnosti in hkrati, odvisno od pogleda, ustvarja novo resničnost.",
+    "stevilo_besed": 30,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 71,
+    "besedilo": "Temelno vprašanje je pa, kako ravnati etično in razvijati empatijo v vse bolj spreminjajočem se svetu.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 72,
+    "besedilo": "Kaj pomeni empatijo v času monetizacije bolečine ali pa v času, ko postaja nekak medijska krajina vse bolj polna nasilja in kako postaja politični diskurs vse bolj nasilja in skoraj, da zahteva nasilja, da se lahko v njem še održuješ.",
+    "stevilo_besed": 40,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 73,
+    "besedilo": "Gledamo en dan v življenju para poslanke Nine, ki se bori za ohranitev varne hiše za ženske žrtve nasilja in učitelja Marka, neozdravljenega alkoholika.",
+    "stevilo_besed": 24,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 74,
+    "besedilo": "Izvrstna Tina Vrbnjak in Marko Mandič, ki priprečljivo spajata odrsko in filmsko igro.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 75,
+    "besedilo": "V bistvu dozirati, koliko si v funkciji odra, da v bistvu prizor še zmeraj funkcionira kot samostojna enota, hkrati pa da ne greš čez potem, kaj je bližnji na tvojem obrazni.",
+    "stevilo_besed": 31,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 76,
+    "besedilo": "Izvajaš prizor s svojim partnerem ali partnerico na odru in istočasno si zelo pozorni na to, kako te snemajo v tistem trenutku kamere, kako se postaviš, da bo to, kar bo vidno na platnih na odru, put prav ujeto.",
+    "stevilo_besed": 39,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 77,
+    "besedilo": "Izvedbeno zahtevna oprizoritev, ki s pomočjo kamer, razkliva to, kar je sicer v teatru ne vidno.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 78,
+    "besedilo": "Od številnih fenomenov sodobnosti je prav sprememba še posebej intrigantna.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 79,
+    "besedilo": "Kaj smo pripravljeni storiti za spremembe in kaj, da dole teh ne pride.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 80,
+    "besedilo": "Oziroma, do katere točke zlorabljamo bolečino drugega, zato, da lahko nekaj spremenimo.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 81,
+    "besedilo": "To so bila poročila ob devetih.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v01",
+    "sentence_id": 82,
+    "besedilo": "Nasvidanje.",
+    "stevilo_besed": 1,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  }
+]

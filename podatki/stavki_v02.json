@@ -1,0 +1,634 @@
+[
+  {
+    "video_id": "v02",
+    "sentence_id": 1,
+    "besedilo": "Dobro jutro.",
+    "stevilo_besed": 2,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 2,
+    "besedilo": "Po deževnem, dokaj toplem jutru, se bo popovdne zjasnilo.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 3,
+    "besedilo": "Nekoliko hladneje bo.",
+    "stevilo_besed": 3,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "besedilo": "Več o današnjem vremenu in tem, kaj nas čaka konec tedna, pa bo povedal dežurni prognosti Karsa Urban Žagar.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "besedilo": "Torej po tem današnjem rahlem dežju in prehodu hladne fronte sedaj v dopovdanskem, popovdanskem času se bo razjasnilo, tako da že danes popovdne bo večinoma marsikje sončno.",
+    "stevilo_besed": 27,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "besedilo": "In to v pretežno jasno vreme pričakujemo tudi jutri, tako da jutrišnji dan bo zaznamovan soncem.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 7,
+    "besedilo": "Le na severo vzhodu Slovenije bo neka izmerne oblačnosti, ampak v glavnem pa govorimo v pretežno jasnem vremenu.",
+    "stevilo_besed": 18,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "besedilo": "Z dnevnimi temperaturami tam večinoma med 5 in 10 stopin celzija, tako da dokaj prijetne temperature jutro pa bo nekoliko hladnejše ravno zaradi jasne noči.",
+    "stevilo_besed": 25,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 9,
+    "besedilo": "In zjutraj bo lahko po nekaterih nižinah nekaj megle, ampak ne bo to zelo trdovratna megla, kot je lahko v tem času.",
+    "stevilo_besed": 22,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "besedilo": "No potem v nedeljo pa znova pričakujemo jazmerno po oblačitev in jugozahodni veter, tako da ne bo tako sončno, pa vendar ne pričakujemo pa davin vsaj predvidoma zvečer in pa temperature okoli 6-7 stopin čez dan, tako da brezkašne drastične spremembe.",
+    "stevilo_besed": 42,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "besedilo": "Potem znova nekaj razjasnitve v noči na ponedeljek, pa znova po oblačitev ponedeljek, tako da nadaljujemo z dokaj dinamičnim vremenom.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 12,
+    "besedilo": "Nekdani vojaški povelnik Gazi Gadi Eisenhout je novi izraelski premijer.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 13,
+    "besedilo": "Po 19 letih se je tako končala era Benjamina Netenjahuja.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "besedilo": "Po burni razpravi je izraelski parlamenci noči z 58 glasovi za, 50 proti in 12 vzdržanimi potrdil novo vlado.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 15,
+    "besedilo": "Tako je Gadi Eisenhout po burni razpravi zapresegal kot novi izraelski premijer.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 16,
+    "besedilo": "S tem se končuje dolgoletno politično obdobje Benjamina Netenjahuja.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 17,
+    "besedilo": "Nehucali Israela naga chodša, še tachtom et perek ašiva v oktober, a kera v apilog.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 18,
+    "besedilo": "Vetahil perek chodš v tledot Israela.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 19,
+    "besedilo": "Perek šel tikun, ripuj v chizuka ahdut v medinat Israela.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "besedilo": "Od hajajoči premi, ki ustraja, da se bovrniu, je novo vlado ostrona padev, zaradi njene odvisnosti od podpore arabskih strag.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 21,
+    "besedilo": "Na ulicah so mnogi menjavo vlada pospremili znaotušenjem.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 22,
+    "besedilo": "Na ulicah so mnogi menjavo vlada pospremili znaotušenjem.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "besedilo": "Svetovni voditelji so izvolitev Eisenkota na čelo nove vlade pozdravili kot priložnost za nov začetek v odnosu do palestincev, Evrope in tudi združenih držav.",
+    "stevilo_besed": 24,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 24,
+    "besedilo": "Navega izraelskega premijeja zdaj čaka zahtevno osklajevanje raznolike koalicije.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 25,
+    "besedilo": "Iskan je kompromisov, da bo lahko resničil vse del svojih obljub.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 26,
+    "besedilo": "Med njimi je tudi, da čez leto in pol v Gazi ne bo več oboroženega Hamasa.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "besedilo": "Slovensko društvo Hospic si prizadeva na Severnem Primorskem vzpostaviti palijativno mrežo, ki bi povezala izvajalce palijativne oskrbe in dejavnosti Hospica.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 28,
+    "besedilo": "Eden od njegovih ciljev je tudi vzpostavitev Hiše Hospic na Sveti Gori.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 29,
+    "besedilo": "Hiše Hospic želje urediti v nekdanjem Romarskem domu.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 30,
+    "besedilo": "Načrti so že pripravljeni, treba je zbrati le še denar za prenovo.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 31,
+    "besedilo": "Trenutno grejo zadeve zelo hitro.",
+    "stevilo_besed": 5,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 32,
+    "besedilo": "V bistvu nas še nas prehitevajo, ker nismo pričakovali, da bo takšen odziv.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 33,
+    "besedilo": "Najprej v sklopu tega, da smo se združili kot mreža, ker je več podpornikov.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "besedilo": "In potem tudi Sveda Sveta Gora, da je odprla vrata Romarskega doma, da se tam lahko uredi centr oziroma hiša Hospic.",
+    "stevilo_besed": 21,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 35,
+    "besedilo": "Ravno v te dni smo tudi dobili že prvi arhitekturni načrt.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 36,
+    "besedilo": "Načrt predvideva osem postelj za potrebe hospica v pritičju, v nadstropih pa tudi sobe za svojce.",
+    "stevilo_besed": 16,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 37,
+    "besedilo": "Lokacija je mirna in prava za trenutek slovesa.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 38,
+    "besedilo": "Za kristjana je to milostni prostor, za nekoga, ki je svojstveno vero, ne reče, kraj pozitivne energije.",
+    "stevilo_besed": 17,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 39,
+    "besedilo": "Sopet za drugega kraj miru, nekega navtiha.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "besedilo": "In mislim, že to je res tako pomembno, ker je tudi, bi rekel ne nazadnje, kot to sredna lokacija sveta gore, ti naše severne primorske in tudi širše regije, z vsem tem mirom, z vsem tem blagosloven, z vsem tom milostjo, res en pomemben dejavnik, da bo lahko tudi trenutek slovesa potekal in je tako res svetem spoštljivem ozračem.",
+    "stevilo_besed": 59,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "besedilo": "A smrt in umiranje sta še vedno tabu temi, opozarje v slovenskem društvu hospic, ki pomaga umirajočim in njihovim svojcem.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 42,
+    "besedilo": "Palijativna oskrva je nepovezana in razpršena, dejavnosti pa je sicer veliko.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "besedilo": "Spremljanje umirajočih na domu, v obolišnicah, v domovih za ustarele, vodenje skupin za žalujoče starše, odrasle, otroke.",
+    "stevilo_besed": 17,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "besedilo": "Potem je veliko detabuizacijskih dogodkov, na katere ne smemo pozabiti, ker v bistvu minevanja, žalovanja, to so vse, tega so vse držijo nekako negativne konotacije, to so tabu teme.",
+    "stevilo_besed": 29,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 45,
+    "besedilo": "In do dobre hospic hiše pridemo šele, ko premagamo določene predsotke in ko...",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 46,
+    "besedilo": "Zelo pomembno delo je pa tudi vzgajanje prostovoljcev.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 47,
+    "besedilo": "Vse dejavnosti želijo zdaj povezati v eno mrežo.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "besedilo": "Cilj je tudi vzpostaviti palijativno točko, kjer bi lahko ljudje na enem mestu dobili vse informacije povezane s palijativno oskrbo.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "besedilo": "Ko je leta 1744 išel zemljevit Kranske, duhovnika, kartografa, matematika in astronoma Janeza Dizmil Floriančiča, smo na slovenskem dobili prvo pravo in natančno kartografsko delo.",
+    "stevilo_besed": 25,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 50,
+    "besedilo": "Floriančič je bil velik entuzijast, pobuda za zemljevit je bila njegova in projekt ga je zaposloval več kot desetletje.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 51,
+    "besedilo": "Zemljevid in njegovega ustvarjalca Janeza Dizmo Floriančiča obravnava monumentalna monografija.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "besedilo": "Skupen projekt Cankarjeve založbe in geografskega inštituta Antona Melika pri znanstveno raziskovalnem centru v Sezuja.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "besedilo": "Desetletje Janez Dizma Floriančič hodil po Kranski in opravil več sto zemljemerskih opazovanj z grajskih stolpov in gorskih slemen.",
+    "stevilo_besed": 19,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 54,
+    "besedilo": "Dosledno terensko delo tedaj ni bilo norma.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 55,
+    "besedilo": "Praviloma so kartografi povzemali eno drugega in vsi so bili tojci.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "besedilo": "Kar pomeni, da so vse prikazi naših vzemelj sicer izboljšovali, ampak ponavljale so so številne napake tako v zemljepisnih imenjih, čist kartografsko in tako naprej.",
+    "stevilo_besed": 25,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "besedilo": "3,5 kvadratnih metrov velikega zemljevida, izrisanega v merilu ena proti 100 tisoč, ne odlikuje le razsvetljenska znanstvena natančnost, pač pa tudi baročne estetske značilnosti.",
+    "stevilo_besed": 24,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 58,
+    "besedilo": "Na zemljevidu pa je tudi prva znana javna omemba triglava spripisano višino, sicer napačno.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "besedilo": "Floriančič tudi po tej plati postavi neke bodoče standarde, namreč še nekaj časa ni bilo točkovno znamčenje, višine gora ni bila navada.",
+    "stevilo_besed": 22,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 60,
+    "besedilo": "Predvsem zato, ker ni bilo podatko.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 61,
+    "besedilo": "Na zemljevidu je zapisan jih približno 2700 zemljepisnih imen.",
+    "stevilo_besed": 9,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 62,
+    "besedilo": "V enem od kotov pa je tudi prvi civilni načrt Kranske prestolnice Ljubljane.",
+    "stevilo_besed": 13,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "besedilo": "Podat tudi veduto in tako na načrtu in veduti označi številka med 39 krajo, ki jih potem posebej razloži v legendi, kar je za preočevalce zgodovina mesta Ljubljane prekrasna vir podatko.",
+    "stevilo_besed": 31,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 64,
+    "besedilo": "Lani so Floriančičev zemljevid dodali na slovensko nacionalno listo UNESCO spomin sveta.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 65,
+    "besedilo": "Z moško ekipno tekmo se bo danes začel v skakalni konec tedna v Tidze Nojštatu.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 66,
+    "besedilo": "Zaradi kazni dom na Prevca bo namesto njega priložnost dobil 19-letni urban Šimnic.",
+    "stevilo_besed": 14,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 67,
+    "besedilo": "Prenos tekme boste lahko spremljali ob 16. uri in 10. minut na našem drugem programu.",
+    "stevilo_besed": 15,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 68,
+    "besedilo": "Še prej pa skakalke čakajo kvalifikacije za posamično tekmo v soboto.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "besedilo": "Nekako situacija napelala do tega, da smo nekako prišli do odločitve, da lahko izkoristim to priložnost in damo mladincem priložnost.",
+    "stevilo_besed": 20,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "besedilo": "Vemo, da je prihod v sloveni pokal zelo težak in se mi zdi, da je prav, da damo mlajši možnost, da vkusijo.",
+    "stevilo_besed": 22,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 71,
+    "besedilo": "Kaj pomeni biti v slovenem pokalu, sploh na ekipni tekmi, ki je bo imel spodbudo ostalih tekmovalcev.",
+    "stevilo_besed": 17,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "besedilo": "In mislim, da je to lahko samo plus za mladega fanta, za urbana in upam, da bo vzel največ, izkoristil največ in oziroma pobrav največ izkušen iz te priložnosti.",
+    "stevilo_besed": 29,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 73,
+    "besedilo": "Ja, v bistvu mi smo naredili vse, kar smo si želeli.",
+    "stevilo_besed": 11,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 74,
+    "besedilo": "V bistvu smo upravljali in skakalni trening in kondicijski trening.",
+    "stevilo_besed": 10,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 75,
+    "besedilo": "Tako da mislim, da smo dober pripravljeni.",
+    "stevilo_besed": 7,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 76,
+    "besedilo": "Vesel sem, da so dekleta uspela tudi na treningu odskakati zelo dober.",
+    "stevilo_besed": 12,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 77,
+    "besedilo": "In že veselo pa čakujemo tole, mini velikanko.",
+    "stevilo_besed": 8,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 78,
+    "besedilo": "To so bila poročila ob devetih.",
+    "stevilo_besed": 6,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 79,
+    "besedilo": "Nasvidenje.",
+    "stevilo_besed": 1,
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  }
+]

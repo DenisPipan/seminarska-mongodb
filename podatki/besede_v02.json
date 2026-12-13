@@ -1,0 +1,7022 @@
+[
+  {
+    "video_id": "v02",
+    "sentence_id": 1,
+    "token_id": 1,
+    "beseda": "dobro",
+    "lema": "dober",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 1,
+    "token_id": 2,
+    "beseda": "jutro",
+    "lema": "jutro",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 2,
+    "token_id": 2,
+    "beseda": "deževnem",
+    "lema": "deževen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 2,
+    "token_id": 4,
+    "beseda": "dokaj",
+    "lema": "dokaj",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 2,
+    "token_id": 5,
+    "beseda": "toplem",
+    "lema": "topel",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 2,
+    "token_id": 6,
+    "beseda": "jutru",
+    "lema": "jutro",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 2,
+    "token_id": 10,
+    "beseda": "popovdne",
+    "lema": "popovdne",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 2,
+    "token_id": 11,
+    "beseda": "zjasnilo",
+    "lema": "zjasniti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 3,
+    "token_id": 1,
+    "beseda": "nekoliko",
+    "lema": "nekoliko",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 3,
+    "token_id": 2,
+    "beseda": "hladneje",
+    "lema": "hladno",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "token_id": 2,
+    "beseda": "o",
+    "lema": "o",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "token_id": 3,
+    "beseda": "današnjem",
+    "lema": "današnji",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "token_id": 4,
+    "beseda": "vremenu",
+    "lema": "vreme",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "token_id": 10,
+    "beseda": "čaka",
+    "lema": "čakati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "token_id": 11,
+    "beseda": "konec",
+    "lema": "konec",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "token_id": 12,
+    "beseda": "tedna",
+    "lema": "teden",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "token_id": 16,
+    "beseda": "povedal",
+    "lema": "povedati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "token_id": 17,
+    "beseda": "dežurni",
+    "lema": "dežuren",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "token_id": 18,
+    "beseda": "prognosti",
+    "lema": "prognosti",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "token_id": 19,
+    "beseda": "karsa",
+    "lema": "karsa",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "token_id": 20,
+    "beseda": "urban",
+    "lema": "urban",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 4,
+    "token_id": 21,
+    "beseda": "žagar",
+    "lema": "žagar",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 4,
+    "beseda": "današnjem",
+    "lema": "današnji",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 5,
+    "beseda": "rahlem",
+    "lema": "rahel",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 6,
+    "beseda": "dežju",
+    "lema": "dež",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 8,
+    "beseda": "prehodu",
+    "lema": "prehod",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 9,
+    "beseda": "hladne",
+    "lema": "hladen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 10,
+    "beseda": "fronte",
+    "lema": "fronta",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 13,
+    "beseda": "dopovdanskem",
+    "lema": "dopovdanski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 15,
+    "beseda": "popovdanskem",
+    "lema": "popovdanski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 16,
+    "beseda": "času",
+    "lema": "čas",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 19,
+    "beseda": "razjasnilo",
+    "lema": "razjasniti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 22,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 25,
+    "beseda": "popovdne",
+    "lema": "popovden",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 27,
+    "beseda": "večinoma",
+    "lema": "večinoma",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 28,
+    "beseda": "marsikje",
+    "lema": "marsikje",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 5,
+    "token_id": 29,
+    "beseda": "sončno",
+    "lema": "sončen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "token_id": 4,
+    "beseda": "pretežno",
+    "lema": "pretežno",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "token_id": 5,
+    "beseda": "jasno",
+    "lema": "jasen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "token_id": 6,
+    "beseda": "vreme",
+    "lema": "vreme",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "token_id": 7,
+    "beseda": "pričakujemo",
+    "lema": "pričakovati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "token_id": 9,
+    "beseda": "jutri",
+    "lema": "jutri",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "token_id": 12,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "token_id": 13,
+    "beseda": "jutrišnji",
+    "lema": "jutrišnji",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "token_id": 16,
+    "beseda": "zaznamovan",
+    "lema": "zaznamovan",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 6,
+    "token_id": 17,
+    "beseda": "soncem",
+    "lema": "sonce",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 7,
+    "token_id": 3,
+    "beseda": "severo",
+    "lema": "sever",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 7,
+    "token_id": 4,
+    "beseda": "vzhodu",
+    "lema": "vzhod",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 7,
+    "token_id": 5,
+    "beseda": "slovenije",
+    "lema": "slovenija",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 7,
+    "token_id": 8,
+    "beseda": "izmerne",
+    "lema": "izmeren",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 7,
+    "token_id": 9,
+    "beseda": "oblačnosti",
+    "lema": "oblačnost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 7,
+    "token_id": 13,
+    "beseda": "glavnem",
+    "lema": "glaven",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 7,
+    "token_id": 15,
+    "beseda": "govorimo",
+    "lema": "govoriti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 7,
+    "token_id": 17,
+    "beseda": "pretežno",
+    "lema": "pretežno",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 7,
+    "token_id": 18,
+    "beseda": "jasnem",
+    "lema": "jasen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 7,
+    "token_id": 19,
+    "beseda": "vremenu",
+    "lema": "vreme",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 1,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 2,
+    "beseda": "dnevnimi",
+    "lema": "dneven",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 3,
+    "beseda": "temperaturami",
+    "lema": "temperatura",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 5,
+    "beseda": "večinoma",
+    "lema": "večinoma",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 10,
+    "beseda": "stopin",
+    "lema": "stopina",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 11,
+    "beseda": "celzija",
+    "lema": "celzij",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 14,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 15,
+    "beseda": "dokaj",
+    "lema": "dokaj",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 16,
+    "beseda": "prijetne",
+    "lema": "prijeten",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 17,
+    "beseda": "temperature",
+    "lema": "temperatura",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 18,
+    "beseda": "jutro",
+    "lema": "jutro",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 21,
+    "beseda": "nekoliko",
+    "lema": "nekoliko",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 22,
+    "beseda": "hladnejše",
+    "lema": "hladen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 24,
+    "beseda": "zaradi",
+    "lema": "zaradi",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 25,
+    "beseda": "jasne",
+    "lema": "jasen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 8,
+    "token_id": 26,
+    "beseda": "noči",
+    "lema": "noč",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 9,
+    "token_id": 2,
+    "beseda": "zjutraj",
+    "lema": "zjutraj",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 9,
+    "token_id": 6,
+    "beseda": "nekaterih",
+    "lema": "nekateri",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 9,
+    "token_id": 7,
+    "beseda": "nižinah",
+    "lema": "nižina",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 9,
+    "token_id": 9,
+    "beseda": "megle",
+    "lema": "megla",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 9,
+    "token_id": 16,
+    "beseda": "trdovratna",
+    "lema": "trdovraten",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 9,
+    "token_id": 17,
+    "beseda": "megla",
+    "lema": "megla",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 9,
+    "token_id": 24,
+    "beseda": "času",
+    "lema": "čas",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 4,
+    "beseda": "nedeljo",
+    "lema": "nedelja",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 6,
+    "beseda": "znova",
+    "lema": "znova",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 7,
+    "beseda": "pričakujemo",
+    "lema": "pričakovati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 8,
+    "beseda": "jazmerno",
+    "lema": "jazmerno",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 10,
+    "beseda": "oblačitev",
+    "lema": "oblačitev",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 12,
+    "beseda": "jugozahodni",
+    "lema": "jugozahoden",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 13,
+    "beseda": "veter",
+    "lema": "veter",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 16,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 20,
+    "beseda": "sončno",
+    "lema": "sončen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 25,
+    "beseda": "pričakujemo",
+    "lema": "pričakovati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 27,
+    "beseda": "davin",
+    "lema": "davin",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 28,
+    "beseda": "vsaj",
+    "lema": "vsaj",
+    "del_govora": "PART",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 29,
+    "beseda": "predvidoma",
+    "lema": "predvidoma",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 30,
+    "beseda": "zvečer",
+    "lema": "zvečer",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 33,
+    "beseda": "temperature",
+    "lema": "temperatura",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 38,
+    "beseda": "stopin",
+    "lema": "stopina",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 39,
+    "beseda": "čez",
+    "lema": "čez",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 43,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 44,
+    "beseda": "brezkašne",
+    "lema": "brezkašen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 45,
+    "beseda": "drastične",
+    "lema": "drastičen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 10,
+    "token_id": 46,
+    "beseda": "spremembe",
+    "lema": "sprememba",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "token_id": 2,
+    "beseda": "znova",
+    "lema": "znova",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "token_id": 4,
+    "beseda": "razjasnitve",
+    "lema": "razjasnitev",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "token_id": 6,
+    "beseda": "noči",
+    "lema": "noč",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "token_id": 8,
+    "beseda": "ponedeljek",
+    "lema": "ponedeljek",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "token_id": 11,
+    "beseda": "znova",
+    "lema": "znova",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "token_id": 13,
+    "beseda": "oblačitev",
+    "lema": "oblačitev",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "token_id": 14,
+    "beseda": "ponedeljek",
+    "lema": "ponedeljek",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "token_id": 17,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "token_id": 18,
+    "beseda": "nadaljujemo",
+    "lema": "nadaljevati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "token_id": 19,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "token_id": 20,
+    "beseda": "dokaj",
+    "lema": "dokaj",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "token_id": 21,
+    "beseda": "dinamičnim",
+    "lema": "dinamičen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 11,
+    "token_id": 22,
+    "beseda": "vremenom",
+    "lema": "vreme",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 12,
+    "token_id": 1,
+    "beseda": "nekdani",
+    "lema": "nekdani",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 12,
+    "token_id": 2,
+    "beseda": "vojaški",
+    "lema": "vojaški",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 12,
+    "token_id": 3,
+    "beseda": "povelnik",
+    "lema": "povelnik",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 12,
+    "token_id": 4,
+    "beseda": "gazi",
+    "lema": "gazi",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 12,
+    "token_id": 5,
+    "beseda": "gadi",
+    "lema": "gadi",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 12,
+    "token_id": 6,
+    "beseda": "eisenhout",
+    "lema": "eisenhout",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 12,
+    "token_id": 8,
+    "beseda": "novi",
+    "lema": "nov",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 12,
+    "token_id": 9,
+    "beseda": "izraelski",
+    "lema": "izraelski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 12,
+    "token_id": 10,
+    "beseda": "premijer",
+    "lema": "premijer",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 13,
+    "token_id": 3,
+    "beseda": "letih",
+    "lema": "leto",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 13,
+    "token_id": 7,
+    "beseda": "končala",
+    "lema": "končati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 13,
+    "token_id": 8,
+    "beseda": "era",
+    "lema": "era",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 13,
+    "token_id": 9,
+    "beseda": "benjamina",
+    "lema": "benjamin",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 13,
+    "token_id": 10,
+    "beseda": "netenjahuja",
+    "lema": "netenjahu",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "token_id": 2,
+    "beseda": "burni",
+    "lema": "buren",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "token_id": 3,
+    "beseda": "razpravi",
+    "lema": "razprava",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "token_id": 5,
+    "beseda": "izraelski",
+    "lema": "izraelski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "token_id": 6,
+    "beseda": "parlamenci",
+    "lema": "parlamenci",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "token_id": 7,
+    "beseda": "noči",
+    "lema": "noč",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "token_id": 8,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "token_id": 10,
+    "beseda": "glasovi",
+    "lema": "glas",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "token_id": 17,
+    "beseda": "vzdržanimi",
+    "lema": "vzdržan",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "token_id": 18,
+    "beseda": "potrdil",
+    "lema": "potrditi",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "token_id": 19,
+    "beseda": "novo",
+    "lema": "nov",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 14,
+    "token_id": 20,
+    "beseda": "vlado",
+    "lema": "vlada",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 15,
+    "token_id": 3,
+    "beseda": "gadi",
+    "lema": "gadi",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 15,
+    "token_id": 4,
+    "beseda": "eisenhout",
+    "lema": "eisenhout",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 15,
+    "token_id": 6,
+    "beseda": "burni",
+    "lema": "buren",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 15,
+    "token_id": 7,
+    "beseda": "razpravi",
+    "lema": "razprava",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 15,
+    "token_id": 8,
+    "beseda": "zapresegal",
+    "lema": "zapresegati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 15,
+    "token_id": 10,
+    "beseda": "novi",
+    "lema": "nov",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 15,
+    "token_id": 11,
+    "beseda": "izraelski",
+    "lema": "izraelski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 15,
+    "token_id": 12,
+    "beseda": "premijer",
+    "lema": "premijer",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 16,
+    "token_id": 4,
+    "beseda": "končuje",
+    "lema": "končevati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 16,
+    "token_id": 5,
+    "beseda": "dolgoletno",
+    "lema": "dolgoleten",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 16,
+    "token_id": 6,
+    "beseda": "politično",
+    "lema": "političen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 16,
+    "token_id": 7,
+    "beseda": "obdobje",
+    "lema": "obdobje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 16,
+    "token_id": 8,
+    "beseda": "benjamina",
+    "lema": "benjamin",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 16,
+    "token_id": 9,
+    "beseda": "netenjahuja",
+    "lema": "netenjahu",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 17,
+    "token_id": 1,
+    "beseda": "nehucali",
+    "lema": "nehucali",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 17,
+    "token_id": 2,
+    "beseda": "israela",
+    "lema": "israela",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 17,
+    "token_id": 3,
+    "beseda": "naga",
+    "lema": "naga",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 17,
+    "token_id": 4,
+    "beseda": "chodša",
+    "lema": "chodša",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 17,
+    "token_id": 7,
+    "beseda": "tachtom",
+    "lema": "tacht",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 17,
+    "token_id": 9,
+    "beseda": "perek",
+    "lema": "perek",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 17,
+    "token_id": 10,
+    "beseda": "ašiva",
+    "lema": "ašivati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 17,
+    "token_id": 12,
+    "beseda": "oktober",
+    "lema": "oktober",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 17,
+    "token_id": 17,
+    "beseda": "apilog",
+    "lema": "apilog",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 18,
+    "token_id": 1,
+    "beseda": "vetahil",
+    "lema": "vetahil",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 18,
+    "token_id": 3,
+    "beseda": "chodš",
+    "lema": "choditi",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 18,
+    "token_id": 5,
+    "beseda": "tledot",
+    "lema": "tledot",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 18,
+    "token_id": 6,
+    "beseda": "israela",
+    "lema": "israel",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 19,
+    "token_id": 1,
+    "beseda": "perek",
+    "lema": "perek",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 19,
+    "token_id": 3,
+    "beseda": "tikun",
+    "lema": "tikuna",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 19,
+    "token_id": 5,
+    "beseda": "ripuj",
+    "lema": "ripuj",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 19,
+    "token_id": 7,
+    "beseda": "chizuka",
+    "lema": "chizuk",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 19,
+    "token_id": 8,
+    "beseda": "ahdut",
+    "lema": "ahduti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 19,
+    "token_id": 10,
+    "beseda": "medinat",
+    "lema": "medinat",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 19,
+    "token_id": 11,
+    "beseda": "israela",
+    "lema": "israel",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 2,
+    "beseda": "hajajoči",
+    "lema": "hajajoč",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 3,
+    "beseda": "premi",
+    "lema": "prema",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 6,
+    "beseda": "ustraja",
+    "lema": "ustrajati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 8,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 10,
+    "beseda": "bovrniu",
+    "lema": "bovren",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 13,
+    "beseda": "novo",
+    "lema": "nov",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 14,
+    "beseda": "vlado",
+    "lema": "vlada",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 15,
+    "beseda": "ostrona",
+    "lema": "ostronati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 16,
+    "beseda": "padev",
+    "lema": "padev",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 18,
+    "beseda": "zaradi",
+    "lema": "zaradi",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 19,
+    "beseda": "njene",
+    "lema": "njen",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 20,
+    "beseda": "odvisnosti",
+    "lema": "odvisnost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 22,
+    "beseda": "podpore",
+    "lema": "podpora",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 23,
+    "beseda": "arabskih",
+    "lema": "arabski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 20,
+    "token_id": 24,
+    "beseda": "strag",
+    "lema": "straga",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 21,
+    "token_id": 2,
+    "beseda": "ulicah",
+    "lema": "ulica",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 21,
+    "token_id": 4,
+    "beseda": "mnogi",
+    "lema": "mnog",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 21,
+    "token_id": 5,
+    "beseda": "menjavo",
+    "lema": "menjava",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 21,
+    "token_id": 6,
+    "beseda": "vlada",
+    "lema": "vlada",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 21,
+    "token_id": 7,
+    "beseda": "pospremili",
+    "lema": "pospremiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 21,
+    "token_id": 8,
+    "beseda": "znaotušenjem",
+    "lema": "znaotušenje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 22,
+    "token_id": 2,
+    "beseda": "ulicah",
+    "lema": "ulica",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 22,
+    "token_id": 4,
+    "beseda": "mnogi",
+    "lema": "mnog",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 22,
+    "token_id": 5,
+    "beseda": "menjavo",
+    "lema": "menjava",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 22,
+    "token_id": 6,
+    "beseda": "vlada",
+    "lema": "vlada",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 22,
+    "token_id": 7,
+    "beseda": "pospremili",
+    "lema": "pospremiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 22,
+    "token_id": 8,
+    "beseda": "znaotušenjem",
+    "lema": "znaotušenje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 1,
+    "beseda": "svetovni",
+    "lema": "svetoven",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 2,
+    "beseda": "voditelji",
+    "lema": "voditelj",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 4,
+    "beseda": "izvolitev",
+    "lema": "izvolitev",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 5,
+    "beseda": "eisenkota",
+    "lema": "eisenkot",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 7,
+    "beseda": "čelo",
+    "lema": "čelo",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 8,
+    "beseda": "nove",
+    "lema": "nov",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 9,
+    "beseda": "vlade",
+    "lema": "vlada",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 10,
+    "beseda": "pozdravili",
+    "lema": "pozdraviti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 12,
+    "beseda": "priložnost",
+    "lema": "priložnost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 14,
+    "beseda": "nov",
+    "lema": "nov",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 15,
+    "beseda": "začetek",
+    "lema": "začetek",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 17,
+    "beseda": "odnosu",
+    "lema": "odnos",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 19,
+    "beseda": "palestincev",
+    "lema": "palestinec",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 21,
+    "beseda": "evrope",
+    "lema": "evropa",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 24,
+    "beseda": "združenih",
+    "lema": "združen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 23,
+    "token_id": 25,
+    "beseda": "držav",
+    "lema": "država",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 24,
+    "token_id": 1,
+    "beseda": "navega",
+    "lema": "navev",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 24,
+    "token_id": 2,
+    "beseda": "izraelskega",
+    "lema": "izraelski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 24,
+    "token_id": 3,
+    "beseda": "premijeja",
+    "lema": "premijej",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 24,
+    "token_id": 5,
+    "beseda": "čaka",
+    "lema": "čakati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 24,
+    "token_id": 6,
+    "beseda": "zahtevno",
+    "lema": "zahteven",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 24,
+    "token_id": 7,
+    "beseda": "osklajevanje",
+    "lema": "osklajevanje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 24,
+    "token_id": 8,
+    "beseda": "raznolike",
+    "lema": "raznolik",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 24,
+    "token_id": 9,
+    "beseda": "koalicije",
+    "lema": "koalicija",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 25,
+    "token_id": 1,
+    "beseda": "iskan",
+    "lema": "iskan",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 25,
+    "token_id": 3,
+    "beseda": "kompromisov",
+    "lema": "kompromis",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 25,
+    "token_id": 5,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 25,
+    "token_id": 8,
+    "beseda": "resničil",
+    "lema": "resničiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 25,
+    "token_id": 10,
+    "beseda": "del",
+    "lema": "del",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 25,
+    "token_id": 12,
+    "beseda": "obljub",
+    "lema": "obljuba",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 26,
+    "token_id": 6,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 26,
+    "token_id": 7,
+    "beseda": "čez",
+    "lema": "čez",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 26,
+    "token_id": 8,
+    "beseda": "leto",
+    "lema": "leto",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 26,
+    "token_id": 12,
+    "beseda": "gazi",
+    "lema": "gaza",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 26,
+    "token_id": 16,
+    "beseda": "oboroženega",
+    "lema": "oborožen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 26,
+    "token_id": 17,
+    "beseda": "hamasa",
+    "lema": "hamas",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 1,
+    "beseda": "slovensko",
+    "lema": "slovenski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 2,
+    "beseda": "društvo",
+    "lema": "društvo",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 3,
+    "beseda": "hospic",
+    "lema": "hospic",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 5,
+    "beseda": "prizadeva",
+    "lema": "prizadevati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 7,
+    "beseda": "severnem",
+    "lema": "severen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 8,
+    "beseda": "primorskem",
+    "lema": "primorsko",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 9,
+    "beseda": "vzpostaviti",
+    "lema": "vzpostaviti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 10,
+    "beseda": "palijativno",
+    "lema": "palijativen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 11,
+    "beseda": "mrežo",
+    "lema": "mreža",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 15,
+    "beseda": "povezala",
+    "lema": "povezati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 16,
+    "beseda": "izvajalce",
+    "lema": "izvajalec",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 17,
+    "beseda": "palijativne",
+    "lema": "palijativen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 18,
+    "beseda": "oskrbe",
+    "lema": "oskrba",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 20,
+    "beseda": "dejavnosti",
+    "lema": "dejavnost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 27,
+    "token_id": 21,
+    "beseda": "hospica",
+    "lema": "hospic",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 28,
+    "token_id": 3,
+    "beseda": "njegovih",
+    "lema": "njegov",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 28,
+    "token_id": 4,
+    "beseda": "ciljev",
+    "lema": "cilj",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 28,
+    "token_id": 7,
+    "beseda": "vzpostavitev",
+    "lema": "vzpostavitev",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 28,
+    "token_id": 8,
+    "beseda": "hiše",
+    "lema": "hiša",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 28,
+    "token_id": 9,
+    "beseda": "hospic",
+    "lema": "hospic",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 28,
+    "token_id": 11,
+    "beseda": "sveti",
+    "lema": "svet",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 28,
+    "token_id": 12,
+    "beseda": "gori",
+    "lema": "gora",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 29,
+    "token_id": 1,
+    "beseda": "hiše",
+    "lema": "hiša",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 29,
+    "token_id": 2,
+    "beseda": "hospic",
+    "lema": "hospic",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 29,
+    "token_id": 3,
+    "beseda": "želje",
+    "lema": "želja",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 29,
+    "token_id": 4,
+    "beseda": "urediti",
+    "lema": "urediti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 29,
+    "token_id": 6,
+    "beseda": "nekdanjem",
+    "lema": "nekdanji",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 29,
+    "token_id": 7,
+    "beseda": "romarskem",
+    "lema": "romarski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 29,
+    "token_id": 8,
+    "beseda": "domu",
+    "lema": "dom",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 30,
+    "token_id": 1,
+    "beseda": "načrti",
+    "lema": "načrt",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 30,
+    "token_id": 4,
+    "beseda": "pripravljeni",
+    "lema": "pripravljen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 30,
+    "token_id": 6,
+    "beseda": "treba",
+    "lema": "treba",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 30,
+    "token_id": 8,
+    "beseda": "zbrati",
+    "lema": "zbrati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 30,
+    "token_id": 11,
+    "beseda": "denar",
+    "lema": "denar",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 30,
+    "token_id": 13,
+    "beseda": "prenovo",
+    "lema": "prenova",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 31,
+    "token_id": 1,
+    "beseda": "trenutno",
+    "lema": "trenutno",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 31,
+    "token_id": 3,
+    "beseda": "zadeve",
+    "lema": "zadeva",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 31,
+    "token_id": 5,
+    "beseda": "hitro",
+    "lema": "hitro",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 32,
+    "token_id": 2,
+    "beseda": "bistvu",
+    "lema": "bistvo",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 32,
+    "token_id": 6,
+    "beseda": "prehitevajo",
+    "lema": "prehitevati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 32,
+    "token_id": 10,
+    "beseda": "pričakovali",
+    "lema": "pričakovati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 32,
+    "token_id": 12,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 32,
+    "token_id": 15,
+    "beseda": "odziv",
+    "lema": "odziv",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 33,
+    "token_id": 1,
+    "beseda": "najprej",
+    "lema": "najprej",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 33,
+    "token_id": 3,
+    "beseda": "sklopu",
+    "lema": "sklop",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 33,
+    "token_id": 6,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 33,
+    "token_id": 9,
+    "beseda": "združili",
+    "lema": "združiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 33,
+    "token_id": 11,
+    "beseda": "mreža",
+    "lema": "mreža",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 33,
+    "token_id": 16,
+    "beseda": "podpornikov",
+    "lema": "podpornik",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 4,
+    "beseda": "sveda",
+    "lema": "sveda",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 5,
+    "beseda": "sveta",
+    "lema": "svet",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 6,
+    "beseda": "gora",
+    "lema": "gora",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 8,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 10,
+    "beseda": "odprla",
+    "lema": "odpreti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 11,
+    "beseda": "vrata",
+    "lema": "vrata",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 12,
+    "beseda": "romarskega",
+    "lema": "romarski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 13,
+    "beseda": "doma",
+    "lema": "dom",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 15,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 19,
+    "beseda": "uredi",
+    "lema": "urediti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 20,
+    "beseda": "centr",
+    "lema": "centr",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 21,
+    "beseda": "oziroma",
+    "lema": "oziroma",
+    "del_govora": "CCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 22,
+    "beseda": "hiša",
+    "lema": "hiša",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 34,
+    "token_id": 23,
+    "beseda": "hospic",
+    "lema": "hospic",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 35,
+    "token_id": 7,
+    "beseda": "dobili",
+    "lema": "dobiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 35,
+    "token_id": 9,
+    "beseda": "prvi",
+    "lema": "prvi",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 35,
+    "token_id": 10,
+    "beseda": "arhitekturni",
+    "lema": "arhitekturen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 35,
+    "token_id": 11,
+    "beseda": "načrt",
+    "lema": "načrt",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 36,
+    "token_id": 1,
+    "beseda": "načrt",
+    "lema": "načrt",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 36,
+    "token_id": 2,
+    "beseda": "predvideva",
+    "lema": "predvidevati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 36,
+    "token_id": 4,
+    "beseda": "postelj",
+    "lema": "postelja",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 36,
+    "token_id": 6,
+    "beseda": "potrebe",
+    "lema": "potreba",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 36,
+    "token_id": 7,
+    "beseda": "hospica",
+    "lema": "hospic",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 36,
+    "token_id": 9,
+    "beseda": "pritičju",
+    "lema": "pritičj",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 36,
+    "token_id": 12,
+    "beseda": "nadstropih",
+    "lema": "nadstrop",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 36,
+    "token_id": 15,
+    "beseda": "sobe",
+    "lema": "soba",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 36,
+    "token_id": 17,
+    "beseda": "svojce",
+    "lema": "svojec",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 37,
+    "token_id": 1,
+    "beseda": "lokacija",
+    "lema": "lokacija",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 37,
+    "token_id": 3,
+    "beseda": "mirna",
+    "lema": "miren",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 37,
+    "token_id": 5,
+    "beseda": "prava",
+    "lema": "pravi",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 37,
+    "token_id": 7,
+    "beseda": "trenutek",
+    "lema": "trenutek",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 37,
+    "token_id": 8,
+    "beseda": "slovesa",
+    "lema": "sloves",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 38,
+    "token_id": 2,
+    "beseda": "kristjana",
+    "lema": "kristjan",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 38,
+    "token_id": 5,
+    "beseda": "milostni",
+    "lema": "milosten",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 38,
+    "token_id": 6,
+    "beseda": "prostor",
+    "lema": "prostor",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 38,
+    "token_id": 9,
+    "beseda": "nekoga",
+    "lema": "nekdo",
+    "del_govora": "PRON",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 38,
+    "token_id": 13,
+    "beseda": "svojstveno",
+    "lema": "svojstven",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 38,
+    "token_id": 14,
+    "beseda": "vero",
+    "lema": "vera",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 38,
+    "token_id": 17,
+    "beseda": "reče",
+    "lema": "reči",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 38,
+    "token_id": 19,
+    "beseda": "kraj",
+    "lema": "kraj",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 38,
+    "token_id": 20,
+    "beseda": "pozitivne",
+    "lema": "pozitiven",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 38,
+    "token_id": 21,
+    "beseda": "energije",
+    "lema": "energija",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 39,
+    "token_id": 1,
+    "beseda": "sopet",
+    "lema": "sopet",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 39,
+    "token_id": 3,
+    "beseda": "drugega",
+    "lema": "drug",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 39,
+    "token_id": 4,
+    "beseda": "kraj",
+    "lema": "kraj",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 39,
+    "token_id": 5,
+    "beseda": "miru",
+    "lema": "mir",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 39,
+    "token_id": 8,
+    "beseda": "navtiha",
+    "lema": "navtih",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 2,
+    "beseda": "mislim",
+    "lema": "misliti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 9,
+    "beseda": "pomembno",
+    "lema": "pomemben",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 16,
+    "beseda": "rekel",
+    "lema": "reči",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 18,
+    "beseda": "nazadnje",
+    "lema": "nazadnje",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 22,
+    "beseda": "sredna",
+    "lema": "sreden",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 23,
+    "beseda": "lokacija",
+    "lema": "lokacija",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 24,
+    "beseda": "sveta",
+    "lema": "svet",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 25,
+    "beseda": "gore",
+    "lema": "gora",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 29,
+    "beseda": "severne",
+    "lema": "severen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 30,
+    "beseda": "primorske",
+    "lema": "primorski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 33,
+    "beseda": "širše",
+    "lema": "širok",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 34,
+    "beseda": "regije",
+    "lema": "regija",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 36,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 39,
+    "beseda": "mirom",
+    "lema": "mir",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 41,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 44,
+    "beseda": "blagosloven",
+    "lema": "blagosloven",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 46,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 48,
+    "beseda": "tom",
+    "lema": "tom",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 49,
+    "beseda": "milostjo",
+    "lema": "milost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 53,
+    "beseda": "pomemben",
+    "lema": "pomemben",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 54,
+    "beseda": "dejavnik",
+    "lema": "dejavnik",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 56,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 60,
+    "beseda": "trenutek",
+    "lema": "trenutek",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 61,
+    "beseda": "slovesa",
+    "lema": "sloves",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 62,
+    "beseda": "potekal",
+    "lema": "potekati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 67,
+    "beseda": "svetem",
+    "lema": "svet",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 68,
+    "beseda": "spoštljivem",
+    "lema": "spoštljiv",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 40,
+    "token_id": 69,
+    "beseda": "ozračem",
+    "lema": "ozrač",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "token_id": 2,
+    "beseda": "smrt",
+    "lema": "smrt",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "token_id": 4,
+    "beseda": "umiranje",
+    "lema": "umiranje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "token_id": 8,
+    "beseda": "tabu",
+    "lema": "tabu",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "token_id": 11,
+    "beseda": "opozarje",
+    "lema": "opozar",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "token_id": 13,
+    "beseda": "slovenskem",
+    "lema": "slovenski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "token_id": 14,
+    "beseda": "društvu",
+    "lema": "društvo",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "token_id": 15,
+    "beseda": "hospic",
+    "lema": "hospic",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "token_id": 18,
+    "beseda": "pomaga",
+    "lema": "pomagati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "token_id": 19,
+    "beseda": "umirajočim",
+    "lema": "umirajoč",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "token_id": 21,
+    "beseda": "njihovim",
+    "lema": "njihov",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 41,
+    "token_id": 22,
+    "beseda": "svojcem",
+    "lema": "svojec",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 42,
+    "token_id": 1,
+    "beseda": "palijativna",
+    "lema": "palijativen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 42,
+    "token_id": 2,
+    "beseda": "oskrva",
+    "lema": "oskrva",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 42,
+    "token_id": 4,
+    "beseda": "nepovezana",
+    "lema": "nepovezan",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 42,
+    "token_id": 6,
+    "beseda": "razpršena",
+    "lema": "razpršen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 42,
+    "token_id": 8,
+    "beseda": "dejavnosti",
+    "lema": "dejavnost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 42,
+    "token_id": 12,
+    "beseda": "veliko",
+    "lema": "veliko",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "token_id": 1,
+    "beseda": "spremljanje",
+    "lema": "spremljanje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "token_id": 2,
+    "beseda": "umirajočih",
+    "lema": "umirajoč",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "token_id": 4,
+    "beseda": "domu",
+    "lema": "dom",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "token_id": 7,
+    "beseda": "obolišnicah",
+    "lema": "obolišnica",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "token_id": 10,
+    "beseda": "domovih",
+    "lema": "dom",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "token_id": 12,
+    "beseda": "ustarele",
+    "lema": "ustarel",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "token_id": 14,
+    "beseda": "vodenje",
+    "lema": "vodenje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "token_id": 15,
+    "beseda": "skupin",
+    "lema": "skupina",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "token_id": 17,
+    "beseda": "žalujoče",
+    "lema": "žalujoč",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "token_id": 18,
+    "beseda": "starše",
+    "lema": "starš",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "token_id": 20,
+    "beseda": "odrasle",
+    "lema": "odrasel",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 43,
+    "token_id": 22,
+    "beseda": "otroke",
+    "lema": "otrok",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 3,
+    "beseda": "veliko",
+    "lema": "veliko",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 4,
+    "beseda": "detabuizacijskih",
+    "lema": "detabuizacijski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 5,
+    "beseda": "dogodkov",
+    "lema": "dogodek",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 10,
+    "beseda": "smemo",
+    "lema": "smeti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 11,
+    "beseda": "pozabiti",
+    "lema": "pozabiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 15,
+    "beseda": "bistvu",
+    "lema": "bistvo",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 16,
+    "beseda": "minevanja",
+    "lema": "minevanje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 18,
+    "beseda": "žalovanja",
+    "lema": "žalovanje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 27,
+    "beseda": "držijo",
+    "lema": "držati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 28,
+    "beseda": "nekako",
+    "lema": "nekako",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 29,
+    "beseda": "negativne",
+    "lema": "negativen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 30,
+    "beseda": "konotacije",
+    "lema": "konotacija",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 34,
+    "beseda": "tabu",
+    "lema": "tabu",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 44,
+    "token_id": 35,
+    "beseda": "teme",
+    "lema": "tema",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 45,
+    "token_id": 3,
+    "beseda": "dobre",
+    "lema": "dober",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 45,
+    "token_id": 4,
+    "beseda": "hospic",
+    "lema": "hospica",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 45,
+    "token_id": 5,
+    "beseda": "hiše",
+    "lema": "hiša",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 45,
+    "token_id": 6,
+    "beseda": "pridemo",
+    "lema": "priti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 45,
+    "token_id": 7,
+    "beseda": "šele",
+    "lema": "šele",
+    "del_govora": "PART",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 45,
+    "token_id": 10,
+    "beseda": "premagamo",
+    "lema": "premagati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 45,
+    "token_id": 11,
+    "beseda": "določene",
+    "lema": "določen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 45,
+    "token_id": 12,
+    "beseda": "predsotke",
+    "lema": "predsotek",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 46,
+    "token_id": 2,
+    "beseda": "pomembno",
+    "lema": "pomemben",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 46,
+    "token_id": 3,
+    "beseda": "delo",
+    "lema": "delo",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 46,
+    "token_id": 7,
+    "beseda": "vzgajanje",
+    "lema": "vzgajanje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 46,
+    "token_id": 8,
+    "beseda": "prostovoljcev",
+    "lema": "prostovoljec",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 47,
+    "token_id": 2,
+    "beseda": "dejavnosti",
+    "lema": "dejavnost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 47,
+    "token_id": 3,
+    "beseda": "želijo",
+    "lema": "želeti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 47,
+    "token_id": 5,
+    "beseda": "povezati",
+    "lema": "povezati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 47,
+    "token_id": 8,
+    "beseda": "mrežo",
+    "lema": "mreža",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "token_id": 1,
+    "beseda": "cilj",
+    "lema": "cilj",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "token_id": 4,
+    "beseda": "vzpostaviti",
+    "lema": "vzpostaviti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "token_id": 5,
+    "beseda": "palijativno",
+    "lema": "palijativen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "token_id": 6,
+    "beseda": "točko",
+    "lema": "točka",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "token_id": 11,
+    "beseda": "ljudje",
+    "lema": "človek",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "token_id": 14,
+    "beseda": "mestu",
+    "lema": "mesto",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "token_id": 15,
+    "beseda": "dobili",
+    "lema": "dobiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "token_id": 17,
+    "beseda": "informacije",
+    "lema": "informacija",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "token_id": 18,
+    "beseda": "povezane",
+    "lema": "povezan",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "token_id": 20,
+    "beseda": "palijativno",
+    "lema": "palijativen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 48,
+    "token_id": 21,
+    "beseda": "oskrbo",
+    "lema": "oskrba",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 3,
+    "beseda": "leta",
+    "lema": "leto",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 6,
+    "beseda": "zemljevit",
+    "lema": "zemljevit",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 7,
+    "beseda": "kranske",
+    "lema": "kranska",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 9,
+    "beseda": "duhovnika",
+    "lema": "duhovnik",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 11,
+    "beseda": "kartografa",
+    "lema": "kartograf",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 13,
+    "beseda": "matematika",
+    "lema": "matematik",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 15,
+    "beseda": "astronoma",
+    "lema": "astronom",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 16,
+    "beseda": "janeza",
+    "lema": "janez",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 17,
+    "beseda": "dizmil",
+    "lema": "dizmil",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 18,
+    "beseda": "floriančiča",
+    "lema": "floriančič",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 22,
+    "beseda": "slovenskem",
+    "lema": "slovenski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 23,
+    "beseda": "dobili",
+    "lema": "dobiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 24,
+    "beseda": "prvo",
+    "lema": "prvi",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 25,
+    "beseda": "pravo",
+    "lema": "pravo",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 27,
+    "beseda": "natančno",
+    "lema": "natančen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 28,
+    "beseda": "kartografsko",
+    "lema": "kartografski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 49,
+    "token_id": 29,
+    "beseda": "delo",
+    "lema": "delo",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 50,
+    "token_id": 1,
+    "beseda": "floriančič",
+    "lema": "floriančič",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 50,
+    "token_id": 4,
+    "beseda": "velik",
+    "lema": "velik",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 50,
+    "token_id": 5,
+    "beseda": "entuzijast",
+    "lema": "entuzijast",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 50,
+    "token_id": 7,
+    "beseda": "pobuda",
+    "lema": "pobuda",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 50,
+    "token_id": 9,
+    "beseda": "zemljevit",
+    "lema": "zemljevit",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 50,
+    "token_id": 12,
+    "beseda": "njegova",
+    "lema": "njegov",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 50,
+    "token_id": 14,
+    "beseda": "projekt",
+    "lema": "projekt",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 50,
+    "token_id": 17,
+    "beseda": "zaposloval",
+    "lema": "zaposlovati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 50,
+    "token_id": 20,
+    "beseda": "desetletje",
+    "lema": "desetletje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 51,
+    "token_id": 1,
+    "beseda": "zemljevid",
+    "lema": "zemljevid",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 51,
+    "token_id": 3,
+    "beseda": "njegovega",
+    "lema": "njegov",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 51,
+    "token_id": 4,
+    "beseda": "ustvarjalca",
+    "lema": "ustvarjalec",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 51,
+    "token_id": 5,
+    "beseda": "janeza",
+    "lema": "janez",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 51,
+    "token_id": 6,
+    "beseda": "dizmo",
+    "lema": "dizma",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 51,
+    "token_id": 7,
+    "beseda": "floriančiča",
+    "lema": "floriančič",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 51,
+    "token_id": 8,
+    "beseda": "obravnava",
+    "lema": "obravnavati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 51,
+    "token_id": 9,
+    "beseda": "monumentalna",
+    "lema": "monumentalen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 51,
+    "token_id": 10,
+    "beseda": "monografija",
+    "lema": "monografija",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "token_id": 1,
+    "beseda": "skupen",
+    "lema": "skupen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "token_id": 2,
+    "beseda": "projekt",
+    "lema": "projekt",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "token_id": 3,
+    "beseda": "cankarjeve",
+    "lema": "cankarjev",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "token_id": 4,
+    "beseda": "založbe",
+    "lema": "založba",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "token_id": 6,
+    "beseda": "geografskega",
+    "lema": "geografski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "token_id": 7,
+    "beseda": "inštituta",
+    "lema": "inštitut",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "token_id": 8,
+    "beseda": "antona",
+    "lema": "anton",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "token_id": 9,
+    "beseda": "melika",
+    "lema": "melik",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "token_id": 11,
+    "beseda": "znanstveno",
+    "lema": "znanstveno",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "token_id": 12,
+    "beseda": "raziskovalnem",
+    "lema": "raziskovalen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "token_id": 13,
+    "beseda": "centru",
+    "lema": "center",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 52,
+    "token_id": 15,
+    "beseda": "sezuja",
+    "lema": "sezu",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 1,
+    "beseda": "desetletje",
+    "lema": "desetletje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 2,
+    "beseda": "janez",
+    "lema": "janez",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 3,
+    "beseda": "dizma",
+    "lema": "dizma",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 4,
+    "beseda": "floriančič",
+    "lema": "floriančič",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 5,
+    "beseda": "hodil",
+    "lema": "hoditi",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 7,
+    "beseda": "kranski",
+    "lema": "kranska",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 9,
+    "beseda": "opravil",
+    "lema": "opraviti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 12,
+    "beseda": "zemljemerskih",
+    "lema": "zemljemerski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 13,
+    "beseda": "opazovanj",
+    "lema": "opazovanje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 14,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 15,
+    "beseda": "grajskih",
+    "lema": "grajski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 16,
+    "beseda": "stolpov",
+    "lema": "stolp",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 18,
+    "beseda": "gorskih",
+    "lema": "gorski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 53,
+    "token_id": 19,
+    "beseda": "slemen",
+    "lema": "sleme",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 54,
+    "token_id": 1,
+    "beseda": "dosledno",
+    "lema": "dosleden",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 54,
+    "token_id": 2,
+    "beseda": "terensko",
+    "lema": "terenski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 54,
+    "token_id": 3,
+    "beseda": "delo",
+    "lema": "delo",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 54,
+    "token_id": 4,
+    "beseda": "tedaj",
+    "lema": "tedaj",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 54,
+    "token_id": 7,
+    "beseda": "norma",
+    "lema": "norma",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 55,
+    "token_id": 1,
+    "beseda": "praviloma",
+    "lema": "praviloma",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 55,
+    "token_id": 3,
+    "beseda": "kartografi",
+    "lema": "kartograf",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 55,
+    "token_id": 4,
+    "beseda": "povzemali",
+    "lema": "povzemati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 55,
+    "token_id": 6,
+    "beseda": "drugega",
+    "lema": "drug",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 55,
+    "token_id": 11,
+    "beseda": "tojci",
+    "lema": "tojec",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "token_id": 2,
+    "beseda": "pomeni",
+    "lema": "pomeniti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "token_id": 4,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "token_id": 7,
+    "beseda": "prikazi",
+    "lema": "prikaz",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "token_id": 9,
+    "beseda": "vzemelj",
+    "lema": "vzemlje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "token_id": 11,
+    "beseda": "izboljšovali",
+    "lema": "izboljšovati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "token_id": 14,
+    "beseda": "ponavljale",
+    "lema": "ponavljati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "token_id": 17,
+    "beseda": "številne",
+    "lema": "številen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "token_id": 18,
+    "beseda": "napake",
+    "lema": "napaka",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "token_id": 21,
+    "beseda": "zemljepisnih",
+    "lema": "zemljepisen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "token_id": 22,
+    "beseda": "imenjih",
+    "lema": "imenje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "token_id": 24,
+    "beseda": "čist",
+    "lema": "čist",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "token_id": 25,
+    "beseda": "kartografsko",
+    "lema": "kartografsko",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 56,
+    "token_id": 28,
+    "beseda": "naprej",
+    "lema": "naprej",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "token_id": 2,
+    "beseda": "kvadratnih",
+    "lema": "kvadraten",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "token_id": 3,
+    "beseda": "metrov",
+    "lema": "meter",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "token_id": 4,
+    "beseda": "velikega",
+    "lema": "velik",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "token_id": 5,
+    "beseda": "zemljevida",
+    "lema": "zemljevid",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "token_id": 7,
+    "beseda": "izrisanega",
+    "lema": "izrisan",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "token_id": 9,
+    "beseda": "merilu",
+    "lema": "merilo",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "token_id": 16,
+    "beseda": "odlikuje",
+    "lema": "odlikovati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "token_id": 18,
+    "beseda": "razsvetljenska",
+    "lema": "razsvetljenski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "token_id": 19,
+    "beseda": "znanstvena",
+    "lema": "znanstven",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "token_id": 20,
+    "beseda": "natančnost",
+    "lema": "natančnost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "token_id": 25,
+    "beseda": "baročne",
+    "lema": "baročen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "token_id": 26,
+    "beseda": "estetske",
+    "lema": "estetski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 57,
+    "token_id": 27,
+    "beseda": "značilnosti",
+    "lema": "značilnost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 58,
+    "token_id": 2,
+    "beseda": "zemljevidu",
+    "lema": "zemljevid",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 58,
+    "token_id": 6,
+    "beseda": "prva",
+    "lema": "prvi",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 58,
+    "token_id": 7,
+    "beseda": "znana",
+    "lema": "znan",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 58,
+    "token_id": 8,
+    "beseda": "javna",
+    "lema": "javen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 58,
+    "token_id": 9,
+    "beseda": "omemba",
+    "lema": "omemba",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 58,
+    "token_id": 10,
+    "beseda": "triglava",
+    "lema": "triglav",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 58,
+    "token_id": 11,
+    "beseda": "spripisano",
+    "lema": "spripisan",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 58,
+    "token_id": 12,
+    "beseda": "višino",
+    "lema": "višina",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 58,
+    "token_id": 15,
+    "beseda": "napačno",
+    "lema": "napačno",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "token_id": 1,
+    "beseda": "floriančič",
+    "lema": "floriančič",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "token_id": 5,
+    "beseda": "plati",
+    "lema": "plat",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "token_id": 6,
+    "beseda": "postavi",
+    "lema": "postaviti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "token_id": 8,
+    "beseda": "bodoče",
+    "lema": "bodoč",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "token_id": 9,
+    "beseda": "standarde",
+    "lema": "standard",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "token_id": 11,
+    "beseda": "namreč",
+    "lema": "namreč",
+    "del_govora": "CCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "token_id": 14,
+    "beseda": "časa",
+    "lema": "čas",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "token_id": 17,
+    "beseda": "točkovno",
+    "lema": "točkoven",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "token_id": 18,
+    "beseda": "znamčenje",
+    "lema": "znamčenje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "token_id": 20,
+    "beseda": "višine",
+    "lema": "višina",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "token_id": 21,
+    "beseda": "gora",
+    "lema": "gora",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 59,
+    "token_id": 24,
+    "beseda": "navada",
+    "lema": "navada",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 60,
+    "token_id": 1,
+    "beseda": "predvsem",
+    "lema": "predvsem",
+    "del_govora": "PART",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 60,
+    "token_id": 7,
+    "beseda": "podatko",
+    "lema": "podatka",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 61,
+    "token_id": 2,
+    "beseda": "zemljevidu",
+    "lema": "zemljevid",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 61,
+    "token_id": 4,
+    "beseda": "zapisan",
+    "lema": "zapisan",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 61,
+    "token_id": 6,
+    "beseda": "približno",
+    "lema": "približno",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 61,
+    "token_id": 8,
+    "beseda": "zemljepisnih",
+    "lema": "zemljepisen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 61,
+    "token_id": 9,
+    "beseda": "imen",
+    "lema": "ime",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 62,
+    "token_id": 8,
+    "beseda": "prvi",
+    "lema": "prvi",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 62,
+    "token_id": 9,
+    "beseda": "civilni",
+    "lema": "civilen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 62,
+    "token_id": 10,
+    "beseda": "načrt",
+    "lema": "načrt",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 62,
+    "token_id": 11,
+    "beseda": "kranske",
+    "lema": "kranski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 62,
+    "token_id": 12,
+    "beseda": "prestolnice",
+    "lema": "prestolnica",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 62,
+    "token_id": 13,
+    "beseda": "ljubljane",
+    "lema": "ljubljana",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 1,
+    "beseda": "podat",
+    "lema": "podat",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 3,
+    "beseda": "veduto",
+    "lema": "veduta",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 7,
+    "beseda": "načrtu",
+    "lema": "načrt",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 9,
+    "beseda": "veduti",
+    "lema": "veduti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 10,
+    "beseda": "označi",
+    "lema": "označiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 11,
+    "beseda": "številka",
+    "lema": "številka",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 14,
+    "beseda": "krajo",
+    "lema": "kraja",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 19,
+    "beseda": "posebej",
+    "lema": "posebej",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 20,
+    "beseda": "razloži",
+    "lema": "razložiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 22,
+    "beseda": "legendi",
+    "lema": "legenda",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 27,
+    "beseda": "preočevalce",
+    "lema": "preočevalec",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 28,
+    "beseda": "zgodovina",
+    "lema": "zgodovina",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 29,
+    "beseda": "mesta",
+    "lema": "mesto",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 30,
+    "beseda": "ljubljane",
+    "lema": "ljubljana",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 31,
+    "beseda": "prekrasna",
+    "lema": "prekrasen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 32,
+    "beseda": "vir",
+    "lema": "vir",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 63,
+    "token_id": 33,
+    "beseda": "podatko",
+    "lema": "podatka",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 64,
+    "token_id": 1,
+    "beseda": "lani",
+    "lema": "lani",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 64,
+    "token_id": 3,
+    "beseda": "floriančičev",
+    "lema": "floriančičev",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 64,
+    "token_id": 4,
+    "beseda": "zemljevid",
+    "lema": "zemljevid",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 64,
+    "token_id": 5,
+    "beseda": "dodali",
+    "lema": "dodati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 64,
+    "token_id": 7,
+    "beseda": "slovensko",
+    "lema": "slovenski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 64,
+    "token_id": 8,
+    "beseda": "nacionalno",
+    "lema": "nacionalen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 64,
+    "token_id": 9,
+    "beseda": "listo",
+    "lema": "lista",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 64,
+    "token_id": 10,
+    "beseda": "unesco",
+    "lema": "unesco",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 64,
+    "token_id": 11,
+    "beseda": "spomin",
+    "lema": "spomin",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 64,
+    "token_id": 12,
+    "beseda": "sveta",
+    "lema": "svet",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 65,
+    "token_id": 1,
+    "beseda": "z",
+    "lema": "z",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 65,
+    "token_id": 2,
+    "beseda": "moško",
+    "lema": "moški",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 65,
+    "token_id": 3,
+    "beseda": "ekipno",
+    "lema": "ekipen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 65,
+    "token_id": 4,
+    "beseda": "tekmo",
+    "lema": "tekma",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 65,
+    "token_id": 8,
+    "beseda": "začel",
+    "lema": "začeti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 65,
+    "token_id": 10,
+    "beseda": "skakalni",
+    "lema": "skakalen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 65,
+    "token_id": 11,
+    "beseda": "konec",
+    "lema": "konec",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 65,
+    "token_id": 12,
+    "beseda": "tedna",
+    "lema": "teden",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 65,
+    "token_id": 14,
+    "beseda": "tidze",
+    "lema": "tidze",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 65,
+    "token_id": 15,
+    "beseda": "nojštatu",
+    "lema": "nojštat",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 66,
+    "token_id": 1,
+    "beseda": "zaradi",
+    "lema": "zaradi",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 66,
+    "token_id": 2,
+    "beseda": "kazni",
+    "lema": "kazen",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 66,
+    "token_id": 3,
+    "beseda": "dom",
+    "lema": "dom",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 66,
+    "token_id": 5,
+    "beseda": "prevca",
+    "lema": "prevc",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 66,
+    "token_id": 7,
+    "beseda": "namesto",
+    "lema": "namesto",
+    "del_govora": "ADP",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 66,
+    "token_id": 9,
+    "beseda": "priložnost",
+    "lema": "priložnost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 66,
+    "token_id": 10,
+    "beseda": "dobil",
+    "lema": "dobiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 66,
+    "token_id": 13,
+    "beseda": "letni",
+    "lema": "leten",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 66,
+    "token_id": 14,
+    "beseda": "urban",
+    "lema": "urban",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 66,
+    "token_id": 15,
+    "beseda": "šimnic",
+    "lema": "šimnic",
+    "del_govora": "PROPN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 67,
+    "token_id": 1,
+    "beseda": "prenos",
+    "lema": "prenos",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 67,
+    "token_id": 2,
+    "beseda": "tekme",
+    "lema": "tekma",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 67,
+    "token_id": 5,
+    "beseda": "spremljali",
+    "lema": "spremljati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 67,
+    "token_id": 8,
+    "beseda": "uri",
+    "lema": "ura",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 67,
+    "token_id": 11,
+    "beseda": "minut",
+    "lema": "minuta",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 67,
+    "token_id": 14,
+    "beseda": "drugem",
+    "lema": "drug",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 67,
+    "token_id": 15,
+    "beseda": "programu",
+    "lema": "program",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 68,
+    "token_id": 4,
+    "beseda": "skakalke",
+    "lema": "skakalka",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 68,
+    "token_id": 5,
+    "beseda": "čakajo",
+    "lema": "čakati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 68,
+    "token_id": 6,
+    "beseda": "kvalifikacije",
+    "lema": "kvalifikacija",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 68,
+    "token_id": 8,
+    "beseda": "posamično",
+    "lema": "posamičen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 68,
+    "token_id": 9,
+    "beseda": "tekmo",
+    "lema": "tekma",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 68,
+    "token_id": 11,
+    "beseda": "soboto",
+    "lema": "sobota",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "token_id": 1,
+    "beseda": "nekako",
+    "lema": "nekako",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "token_id": 2,
+    "beseda": "situacija",
+    "lema": "situacija",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "token_id": 3,
+    "beseda": "napelala",
+    "lema": "napelati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "token_id": 7,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "token_id": 9,
+    "beseda": "nekako",
+    "lema": "nekako",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "token_id": 10,
+    "beseda": "prišli",
+    "lema": "priti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "token_id": 12,
+    "beseda": "odločitve",
+    "lema": "odločitev",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "token_id": 14,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "token_id": 16,
+    "beseda": "izkoristim",
+    "lema": "izkoristiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "token_id": 18,
+    "beseda": "priložnost",
+    "lema": "priložnost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "token_id": 20,
+    "beseda": "damo",
+    "lema": "dati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "token_id": 21,
+    "beseda": "mladincem",
+    "lema": "mladinec",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 69,
+    "token_id": 22,
+    "beseda": "priložnost",
+    "lema": "priložnost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 1,
+    "beseda": "vemo",
+    "lema": "vedeti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 3,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 5,
+    "beseda": "prihod",
+    "lema": "prihod",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 7,
+    "beseda": "sloveni",
+    "lema": "sloven",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 8,
+    "beseda": "pokal",
+    "lema": "pokal",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 10,
+    "beseda": "težak",
+    "lema": "težek",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 14,
+    "beseda": "zdi",
+    "lema": "zdeti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 16,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 18,
+    "beseda": "prav",
+    "lema": "prav",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 20,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 21,
+    "beseda": "damo",
+    "lema": "dati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 22,
+    "beseda": "mlajši",
+    "lema": "mlad",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 23,
+    "beseda": "možnost",
+    "lema": "možnost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 25,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 70,
+    "token_id": 26,
+    "beseda": "vkusijo",
+    "lema": "vkusiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 71,
+    "token_id": 2,
+    "beseda": "pomeni",
+    "lema": "pomeniti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 71,
+    "token_id": 5,
+    "beseda": "slovenem",
+    "lema": "sloven",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 71,
+    "token_id": 6,
+    "beseda": "pokalu",
+    "lema": "pokal",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 71,
+    "token_id": 8,
+    "beseda": "sploh",
+    "lema": "sploh",
+    "del_govora": "PART",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 71,
+    "token_id": 10,
+    "beseda": "ekipni",
+    "lema": "ekipen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 71,
+    "token_id": 11,
+    "beseda": "tekmi",
+    "lema": "tekma",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 71,
+    "token_id": 17,
+    "beseda": "spodbudo",
+    "lema": "spodbuda",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 71,
+    "token_id": 18,
+    "beseda": "ostalih",
+    "lema": "ostal",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 71,
+    "token_id": 19,
+    "beseda": "tekmovalcev",
+    "lema": "tekmovalec",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 2,
+    "beseda": "mislim",
+    "lema": "misliti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 4,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 9,
+    "beseda": "plus",
+    "lema": "plus",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 11,
+    "beseda": "mladega",
+    "lema": "mlad",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 12,
+    "beseda": "fanta",
+    "lema": "fant",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 15,
+    "beseda": "urbana",
+    "lema": "urban",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 17,
+    "beseda": "upam",
+    "lema": "upati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 19,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 21,
+    "beseda": "vzel",
+    "lema": "vzeti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 22,
+    "beseda": "največ",
+    "lema": "največ",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 24,
+    "beseda": "izkoristil",
+    "lema": "izkoristiti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 25,
+    "beseda": "največ",
+    "lema": "največ",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 27,
+    "beseda": "oziroma",
+    "lema": "oziroma",
+    "del_govora": "CCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 28,
+    "beseda": "pobrav",
+    "lema": "pobraviti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 29,
+    "beseda": "največ",
+    "lema": "največ",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 30,
+    "beseda": "izkušen",
+    "lema": "izkušen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 72,
+    "token_id": 33,
+    "beseda": "priložnosti",
+    "lema": "priložnost",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 73,
+    "token_id": 4,
+    "beseda": "bistvu",
+    "lema": "bistvo",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 73,
+    "token_id": 7,
+    "beseda": "naredili",
+    "lema": "narediti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 73,
+    "token_id": 13,
+    "beseda": "želeli",
+    "lema": "želeti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 74,
+    "token_id": 2,
+    "beseda": "bistvu",
+    "lema": "bistvo",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 74,
+    "token_id": 4,
+    "beseda": "upravljali",
+    "lema": "upravljati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 74,
+    "token_id": 6,
+    "beseda": "skakalni",
+    "lema": "skakalen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 74,
+    "token_id": 7,
+    "beseda": "trening",
+    "lema": "trening",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 74,
+    "token_id": 9,
+    "beseda": "kondicijski",
+    "lema": "kondicijski",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 74,
+    "token_id": 10,
+    "beseda": "trening",
+    "lema": "trening",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 75,
+    "token_id": 2,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 75,
+    "token_id": 3,
+    "beseda": "mislim",
+    "lema": "misliti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 75,
+    "token_id": 5,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 75,
+    "token_id": 7,
+    "beseda": "dober",
+    "lema": "dober",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 75,
+    "token_id": 8,
+    "beseda": "pripravljeni",
+    "lema": "pripravljen",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 76,
+    "token_id": 1,
+    "beseda": "vesel",
+    "lema": "vesel",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 76,
+    "token_id": 4,
+    "beseda": "da",
+    "lema": "da",
+    "del_govora": "SCONJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 76,
+    "token_id": 6,
+    "beseda": "dekleta",
+    "lema": "dekle",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 76,
+    "token_id": 7,
+    "beseda": "uspela",
+    "lema": "uspeti",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 76,
+    "token_id": 10,
+    "beseda": "treningu",
+    "lema": "trening",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 76,
+    "token_id": 11,
+    "beseda": "odskakati",
+    "lema": "odskakati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 76,
+    "token_id": 13,
+    "beseda": "dober",
+    "lema": "dober",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 77,
+    "token_id": 3,
+    "beseda": "veselo",
+    "lema": "veselo",
+    "del_govora": "ADV",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 77,
+    "token_id": 5,
+    "beseda": "čakujemo",
+    "lema": "čakovati",
+    "del_govora": "VERB",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 77,
+    "token_id": 6,
+    "beseda": "tole",
+    "lema": "tale",
+    "del_govora": "DET",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 77,
+    "token_id": 8,
+    "beseda": "mini",
+    "lema": "mini",
+    "del_govora": "ADJ",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 77,
+    "token_id": 9,
+    "beseda": "velikanko",
+    "lema": "velikanka",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 78,
+    "token_id": 4,
+    "beseda": "poročila",
+    "lema": "poročilo",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  },
+  {
+    "video_id": "v02",
+    "sentence_id": 79,
+    "token_id": 1,
+    "beseda": "nasvidenje",
+    "lema": "nasvidenje",
+    "del_govora": "NOUN",
+    "tip_teksta": "poročilo",
+    "vir": "RTV Slovenija"
+  }
+]
