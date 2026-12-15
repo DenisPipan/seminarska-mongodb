@@ -1,7 +1,4 @@
 // Seminarska naloga: vsebinska analiza videoposnetkov
-// Prej je treba uvoziti zbirki besede in stavki.
-// Prvič poženi vse po vrsti, potem dela tudi vsak ukaz posebej.
-
 // 0.1 preverim uvoz
 use("seminarska");
 print("Število besed in stavkov");
