@@ -1,126 +1,51 @@
 [{
 	"_id": {
-		"$oid": "6b1f15672377d59340f4b784"
+		"$oid": "6b21ca93219922bd0118e079"
 	},
 	"video_id": "v03",
-	"datum_analize": {
-		"$date": "2026-12-13T22:00:07.479Z"
-	},
 	"kljucne_besede": [
 		{
 			"beseda": "kartuzija",
-			"ocena": 0.01452,
-			"TF": 0.01047,
-			"IDF": 1.38629,
-			"pojavitve": 15
+			"ocena": 0.0145
 		},
 		{
 			"beseda": "konica",
-			"ocena": 0.01452,
-			"TF": 0.01047,
-			"IDF": 1.38629,
-			"pojavitve": 15
+			"ocena": 0.0145
 		},
 		{
 			"beseda": "koniški",
-			"ocena": 0.00968,
-			"TF": 0.00698,
-			"IDF": 1.38629,
-			"pojavitve": 10
+			"ocena": 0.0097
 		},
 		{
 			"beseda": "žički",
-			"ocena": 0.00968,
-			"TF": 0.00698,
-			"IDF": 1.38629,
-			"pojavitve": 10
+			"ocena": 0.0097
 		},
 		{
 			"beseda": "stoletje",
-			"ocena": 0.00871,
-			"TF": 0.01257,
-			"IDF": 0.69315,
-			"pojavitve": 18
+			"ocena": 0.0087
 		},
 		{
 			"beseda": "star",
-			"ocena": 0.00629,
-			"TF": 0.00908,
-			"IDF": 0.69315,
-			"pojavitve": 13
-		},
-		{
-			"beseda": "konj",
-			"ocena": 0.00581,
-			"TF": 0.00419,
-			"IDF": 1.38629,
-			"pojavitve": 6
+			"ocena": 0.0063
 		},
 		{
 			"beseda": "cerkven",
-			"ocena": 0.00581,
-			"TF": 0.00419,
-			"IDF": 1.38629,
-			"pojavitve": 6
+			"ocena": 0.0058
+		},
+		{
+			"beseda": "konj",
+			"ocena": 0.0058
 		},
 		{
 			"beseda": "konjica",
-			"ocena": 0.00581,
-			"TF": 0.00419,
-			"IDF": 1.38629,
-			"pojavitve": 6
+			"ocena": 0.0058
 		},
 		{
-			"beseda": "grad",
-			"ocena": 0.00484,
-			"TF": 0.00698,
-			"IDF": 0.69315,
-			"pojavitve": 10
+			"beseda": "gotika",
+			"ocena": 0.0048
 		}
 	],
 	"metoda": "TF-IDF",
-	"najpogostejse_besede": [
-		{
-			"beseda": "stoletje",
-			"stevilo": 18
-		},
-		{
-			"beseda": "mesto",
-			"stevilo": 17
-		},
-		{
-			"beseda": "slovenski",
-			"stevilo": 16
-		},
-		{
-			"beseda": "kartuzija",
-			"stevilo": 15
-		},
-		{
-			"beseda": "konica",
-			"stevilo": 15
-		},
-		{
-			"beseda": "star",
-			"stevilo": 13
-		},
-		{
-			"beseda": "velik",
-			"stevilo": 12
-		},
-		{
-			"beseda": "grad",
-			"stevilo": 10
-		},
-		{
-			"beseda": "koniški",
-			"stevilo": 10
-		},
-		{
-			"beseda": "prostor",
-			"stevilo": 10
-		}
-	],
 	"teme": [
 		"kulturna dediščina in zgodovina",
 		"sakralna arhitektura in religija",
@@ -130,127 +55,52 @@
 },
 {
 	"_id": {
-		"$oid": "6b1f15672377d59340f4b785"
+		"$oid": "6b21ca93219922bd0118e07a"
 	},
 	"video_id": "v04",
-	"datum_analize": {
-		"$date": "2026-12-13T22:00:07.479Z"
-	},
 	"kljucne_besede": [
 		{
 			"beseda": "gorica",
-			"ocena": 0.03245,
-			"TF": 0.0234,
-			"IDF": 1.38629,
-			"pojavitve": 66
+			"ocena": 0.0324
 		},
 		{
 			"beseda": "goriški",
-			"ocena": 0.01524,
-			"TF": 0.01099,
-			"IDF": 1.38629,
-			"pojavitve": 31
+			"ocena": 0.0152
 		},
 		{
 			"beseda": "meja",
-			"ocena": 0.00836,
-			"TF": 0.00603,
-			"IDF": 1.38629,
-			"pojavitve": 17
+			"ocena": 0.0084
 		},
 		{
 			"beseda": "stavba",
-			"ocena": 0.00614,
-			"TF": 0.00887,
-			"IDF": 0.69315,
-			"pojavitve": 25
+			"ocena": 0.0061
 		},
 		{
 			"beseda": "mesto",
-			"ocena": 0.00602,
-			"TF": 0.02092,
-			"IDF": 0.28768,
-			"pojavitve": 59
-		},
-		{
-			"beseda": "vojna",
-			"ocena": 0.00492,
-			"TF": 0.00709,
-			"IDF": 0.69315,
-			"pojavitve": 20
+			"ocena": 0.006
 		},
 		{
 			"beseda": "stoletje",
-			"ocena": 0.00492,
-			"TF": 0.00709,
-			"IDF": 0.69315,
-			"pojavitve": 20
+			"ocena": 0.0049
+		},
+		{
+			"beseda": "vojna",
+			"ocena": 0.0049
 		},
 		{
 			"beseda": "likoven",
-			"ocena": 0.00442,
-			"TF": 0.00319,
-			"IDF": 1.38629,
-			"pojavitve": 9
-		},
-		{
-			"beseda": "trg",
-			"ocena": 0.00393,
-			"TF": 0.00567,
-			"IDF": 0.69315,
-			"pojavitve": 16
+			"ocena": 0.0044
 		},
 		{
 			"beseda": "slovenec",
-			"ocena": 0.00393,
-			"TF": 0.00284,
-			"IDF": 1.38629,
-			"pojavitve": 8
+			"ocena": 0.0039
+		},
+		{
+			"beseda": "trg",
+			"ocena": 0.0039
 		}
 	],
 	"metoda": "TF-IDF",
-	"najpogostejse_besede": [
-		{
-			"beseda": "gorica",
-			"stevilo": 66
-		},
-		{
-			"beseda": "mesto",
-			"stevilo": 59
-		},
-		{
-			"beseda": "leto",
-			"stevilo": 53
-		},
-		{
-			"beseda": "nov",
-			"stevilo": 47
-		},
-		{
-			"beseda": "goriški",
-			"stevilo": 31
-		},
-		{
-			"beseda": "slovenski",
-			"stevilo": 31
-		},
-		{
-			"beseda": "prvi",
-			"stevilo": 28
-		},
-		{
-			"beseda": "prostor",
-			"stevilo": 26
-		},
-		{
-			"beseda": "stavba",
-			"stevilo": 25
-		},
-		{
-			"beseda": "drug",
-			"stevilo": 24
-		}
-	],
 	"teme": [
 		"meja in slovenska manjšina",
 		"mesto in urbanizem",
@@ -260,258 +110,52 @@
 },
 {
 	"_id": {
-		"$oid": "6b1f15672377d59340f4b786"
-	},
-	"video_id": "v01",
-	"datum_analize": {
-		"$date": "2026-12-13T22:00:07.479Z"
-	},
-	"kljucne_besede": [
-		{
-			"beseda": "stranka",
-			"ocena": 0.01989,
-			"TF": 0.01435,
-			"IDF": 1.38629,
-			"pojavitve": 10
-		},
-		{
-			"beseda": "deželjen",
-			"ocena": 0.00994,
-			"TF": 0.00717,
-			"IDF": 1.38629,
-			"pojavitve": 5
-		},
-		{
-			"beseda": "nasilje",
-			"ocena": 0.00994,
-			"TF": 0.00717,
-			"IDF": 1.38629,
-			"pojavitve": 5
-		},
-		{
-			"beseda": "poslanski",
-			"ocena": 0.00796,
-			"TF": 0.00574,
-			"IDF": 1.38629,
-			"pojavitve": 4
-		},
-		{
-			"beseda": "magdeburg",
-			"ocena": 0.00796,
-			"TF": 0.00574,
-			"IDF": 1.38629,
-			"pojavitve": 4
-		},
-		{
-			"beseda": "saška",
-			"ocena": 0.00796,
-			"TF": 0.00574,
-			"IDF": 1.38629,
-			"pojavitve": 4
-		},
-		{
-			"beseda": "predsednik",
-			"ocena": 0.00796,
-			"TF": 0.00574,
-			"IDF": 1.38629,
-			"pojavitve": 4
-		},
-		{
-			"beseda": "igra",
-			"ocena": 0.00796,
-			"TF": 0.00574,
-			"IDF": 1.38629,
-			"pojavitve": 4
-		},
-		{
-			"beseda": "zigmund",
-			"ocena": 0.00796,
-			"TF": 0.00574,
-			"IDF": 1.38629,
-			"pojavitve": 4
-		},
-		{
-			"beseda": "članica",
-			"ocena": 0.00597,
-			"TF": 0.0043,
-			"IDF": 1.38629,
-			"pojavitve": 3
-		}
-	],
-	"metoda": "TF-IDF",
-	"najpogostejse_besede": [
-		{
-			"beseda": "stranka",
-			"stevilo": 10
-		},
-		{
-			"beseda": "deželjen",
-			"stevilo": 5
-		},
-		{
-			"beseda": "drug",
-			"stevilo": 5
-		},
-		{
-			"beseda": "morati",
-			"stevilo": 5
-		},
-		{
-			"beseda": "nasilje",
-			"stevilo": 5
-		},
-		{
-			"beseda": "nov",
-			"stevilo": 5
-		},
-		{
-			"beseda": "igra",
-			"stevilo": 4
-		},
-		{
-			"beseda": "magdeburg",
-			"stevilo": 4
-		},
-		{
-			"beseda": "poslanski",
-			"stevilo": 4
-		},
-		{
-			"beseda": "predsednik",
-			"stevilo": 4
-		}
-	],
-	"teme": [
-		"politika",
-		"mednarodni odnosi in vojna",
-		"šport",
-		"gledališče in likovna umetnost"
-	],
-	"utemeljitev_tem": "Leme stranka, deželjen, poslanski, predsednik, Magdeburg, Zigmund kažejo na volitve v Saški-Anhaltu (politika); Rusija, Moskva, Kijev, ukrajinski, obveščevalen, ameriški na odnose Rusija–Evropa–ZDA; polčas in igra na rokometno tekmo; oder, kamera in nasilje na gledališko predstavo Changes. Samodejni predlog je spregledal gledališče, ker ima lema 'igra' dvojni pomen."
-},
-{
-	"_id": {
-		"$oid": "6b1f15672377d59340f4b787"
+		"$oid": "6b21ca93219922bd0118e07b"
 	},
 	"video_id": "v02",
-	"datum_analize": {
-		"$date": "2026-12-13T22:00:07.479Z"
-	},
 	"kljucne_besede": [
 		{
 			"beseda": "hospic",
-			"ocena": 0.0162,
-			"TF": 0.01169,
-			"IDF": 1.38629,
-			"pojavitve": 7
-		},
-		{
-			"beseda": "zemljevid",
-			"ocena": 0.01157,
-			"TF": 0.00835,
-			"IDF": 1.38629,
-			"pojavitve": 5
-		},
-		{
-			"beseda": "palijativen",
-			"ocena": 0.01157,
-			"TF": 0.00835,
-			"IDF": 1.38629,
-			"pojavitve": 5
+			"ocena": 0.0162
 		},
 		{
 			"beseda": "floriančič",
-			"ocena": 0.01157,
-			"TF": 0.00835,
-			"IDF": 1.38629,
-			"pojavitve": 5
+			"ocena": 0.0116
 		},
 		{
-			"beseda": "vreme",
-			"ocena": 0.00926,
-			"TF": 0.00668,
-			"IDF": 1.38629,
-			"pojavitve": 4
+			"beseda": "palijativen",
+			"ocena": 0.0116
+		},
+		{
+			"beseda": "zemljevid",
+			"ocena": 0.0116
 		},
 		{
 			"beseda": "izraelski",
-			"ocena": 0.00926,
-			"TF": 0.00668,
-			"IDF": 1.38629,
-			"pojavitve": 4
+			"ocena": 0.0093
 		},
 		{
-			"beseda": "čakati",
-			"ocena": 0.00694,
-			"TF": 0.00501,
-			"IDF": 1.38629,
-			"pojavitve": 3
-		},
-		{
-			"beseda": "trening",
-			"ocena": 0.00694,
-			"TF": 0.00501,
-			"IDF": 1.38629,
-			"pojavitve": 3
+			"beseda": "vreme",
+			"ocena": 0.0093
 		},
 		{
 			"beseda": "mreža",
-			"ocena": 0.00694,
-			"TF": 0.00501,
-			"IDF": 1.38629,
-			"pojavitve": 3
+			"ocena": 0.0069
 		},
 		{
 			"beseda": "temperatura",
-			"ocena": 0.00694,
-			"TF": 0.00501,
-			"IDF": 1.38629,
-			"pojavitve": 3
+			"ocena": 0.0069
+		},
+		{
+			"beseda": "trening",
+			"ocena": 0.0069
+		},
+		{
+			"beseda": "čakati",
+			"ocena": 0.0069
 		}
 	],
 	"metoda": "TF-IDF",
-	"najpogostejse_besede": [
-		{
-			"beseda": "hospic",
-			"stevilo": 7
-		},
-		{
-			"beseda": "nov",
-			"stevilo": 6
-		},
-		{
-			"beseda": "dom",
-			"stevilo": 5
-		},
-		{
-			"beseda": "floriančič",
-			"stevilo": 5
-		},
-		{
-			"beseda": "načrt",
-			"stevilo": 5
-		},
-		{
-			"beseda": "palijativen",
-			"stevilo": 5
-		},
-		{
-			"beseda": "priložnost",
-			"stevilo": 5
-		},
-		{
-			"beseda": "svet",
-			"stevilo": 5
-		},
-		{
-			"beseda": "vlada",
-			"stevilo": 5
-		},
-		{
-			"beseda": "zemljevid",
-			"stevilo": 5
-		}
-	],
 	"teme": [
 		"zdravstvo in socialna oskrba",
 		"vreme",
@@ -519,6 +163,62 @@
 		"kulturna dediščina in zgodovina",
 		"šport"
 	],
-	"utemeljitev_tem": "Hospic, palijativen, mreža in oskrba opisujejo prispevek o hiši Hospic; vreme in temperatura vremensko napoved; izraelski (premier Eisenkot) mednarodno novico; Floriančič in zemljevid prispevek o kartografski dediščini; trening, tekma in ekipen smučarske skoke. Poročila so tematsko razpršena, zato imajo več tem."
+	"utemeljitev_tem": "Hospic, palijativen in mreža opisujejo prispevek o hiši Hospic; vreme in temperatura vremensko napoved; izraelski (premier Eisenkot) mednarodno novico (en zadetek, tema dodana ročno); Floriančič in zemljevid prispevek o kartografski dediščini; trening in ekipen smučarske skoke. Poročila so tematsko razpršena, zato imajo več tem."
+},
+{
+	"_id": {
+		"$oid": "6b21ca93219922bd0118e07c"
+	},
+	"video_id": "v01",
+	"kljucne_besede": [
+		{
+			"beseda": "stranka",
+			"ocena": 0.0199
+		},
+		{
+			"beseda": "deželjen",
+			"ocena": 0.0099
+		},
+		{
+			"beseda": "nasilje",
+			"ocena": 0.0099
+		},
+		{
+			"beseda": "igra",
+			"ocena": 0.008
+		},
+		{
+			"beseda": "magdeburg",
+			"ocena": 0.008
+		},
+		{
+			"beseda": "poslanski",
+			"ocena": 0.008
+		},
+		{
+			"beseda": "predsednik",
+			"ocena": 0.008
+		},
+		{
+			"beseda": "saška",
+			"ocena": 0.008
+		},
+		{
+			"beseda": "zigmund",
+			"ocena": 0.008
+		},
+		{
+			"beseda": "afd",
+			"ocena": 0.006
+		}
+	],
+	"metoda": "TF-IDF",
+	"teme": [
+		"politika",
+		"mednarodni odnosi in vojna",
+		"šport",
+		"gledališče in likovna umetnost"
+	],
+	"utemeljitev_tem": "Leme stranka, deželjen, poslanski, predsednik, Magdeburg, Zigmund kažejo na volitve v Saški-Anhaltu (politika); Moskva, Kijev, Nemčija, obveščevalen, ameriški na odnose Rusija–Evropa–ZDA; oder, kamera, empatija in nasilje na gledališko predstavo Changes. Šport je dodan ročno: samodejni predlog ima zanj le en zadetek (igra), prispevek o rokometni tekmi pa je v poročilih."
 }]
 

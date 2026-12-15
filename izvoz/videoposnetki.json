@@ -1,6 +1,6 @@
 [{
 	"_id": {
-		"$oid": "6b1f1562ef893bd71643c8c7"
+		"$oid": "6b21ca8f96d39e4bb1284d6f"
 	},
 	"video_id": "v01",
 	"naslov": "Poročila ob 9h (8. 12. 2026)",
@@ -14,13 +14,13 @@
 		"stranka",
 		"deželjen",
 		"nasilje",
-		"poslanski",
-		"magdeburg",
-		"saška",
-		"predsednik",
 		"igra",
+		"magdeburg",
+		"poslanski",
+		"predsednik",
+		"saška",
 		"zigmund",
-		"članica"
+		"afd"
 	],
 	"teme": [
 		"politika",
@@ -31,7 +31,7 @@
 },
 {
 	"_id": {
-		"$oid": "6b1f1562ef893bd71643c8c8"
+		"$oid": "6b21ca8f96d39e4bb1284d70"
 	},
 	"video_id": "v02",
 	"naslov": "Poročila ob 9h (11. 12. 2026)",
@@ -43,15 +43,15 @@
 	"opis": "Jutranja TV poročila: vremenska napoved za konec tedna, novi izraelski premier Gadi Eisenkot, hiša Hospic na Sveti Gori, monografija o Floriančičevem zemljevidu Kranjske in smučarski skoki v Titisee-Neustadtu.",
 	"kljucne_besede": [
 		"hospic",
-		"zemljevid",
-		"palijativen",
 		"floriančič",
-		"vreme",
+		"palijativen",
+		"zemljevid",
 		"izraelski",
-		"čakati",
-		"trening",
+		"vreme",
 		"mreža",
-		"temperatura"
+		"temperatura",
+		"trening",
+		"čakati"
 	],
 	"teme": [
 		"zdravstvo in socialna oskrba",
@@ -63,7 +63,7 @@
 },
 {
 	"_id": {
-		"$oid": "6b1f1562ef893bd71643c8c9"
+		"$oid": "6b21ca8f96d39e4bb1284d71"
 	},
 	"video_id": "v03",
 	"naslov": "Mestne promenade: Slovenske Konjice",
@@ -80,10 +80,10 @@
 		"žički",
 		"stoletje",
 		"star",
-		"konj",
 		"cerkven",
+		"konj",
 		"konjica",
-		"grad"
+		"gotika"
 	],
 	"teme": [
 		"kulturna dediščina in zgodovina",
@@ -93,7 +93,7 @@
 },
 {
 	"_id": {
-		"$oid": "6b1f1562ef893bd71643c8ca"
+		"$oid": "6b21ca8f96d39e4bb1284d72"
 	},
 	"video_id": "v04",
 	"naslov": "Mestne promenade: Gorica in Nova Gorica",
@@ -109,11 +109,11 @@
 		"meja",
 		"stavba",
 		"mesto",
-		"vojna",
 		"stoletje",
+		"vojna",
 		"likoven",
-		"trg",
-		"slovenec"
+		"slovenec",
+		"trg"
 	],
 	"teme": [
 		"meja in slovenska manjšina",

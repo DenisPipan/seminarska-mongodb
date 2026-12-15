@@ -1,5 +1,4 @@
-﻿
-==================== 0.1 Število besed in stavkov po videih ====================
+Število besed in stavkov
 [
   {
     stevilo_besed: 791,
@@ -22,8 +21,7 @@
     stevilo_stavkov: 338
   }
 ]
-
-==================== 0.2 Primer dokumenta iz zbirke besede (find) ====================
+Primer besede
 [
   {
     video_id: 'v01',
@@ -37,8 +35,8 @@
   },
   {
     video_id: 'v01',
-    sentence_id: 5,
-    token_id: 1,
+    sentence_id: 15,
+    token_id: 12,
     beseda: 'afd',
     lema: 'afd',
     del_govora: 'PROPN',
@@ -47,8 +45,8 @@
   },
   {
     video_id: 'v01',
-    sentence_id: 15,
-    token_id: 12,
+    sentence_id: 5,
+    token_id: 1,
     beseda: 'afd',
     lema: 'afd',
     del_govora: 'PROPN',
@@ -56,8 +54,7 @@
     vir: 'RTV Slovenija'
   }
 ]
-
-==================== 4.2 Zbirka videoposnetki (find) ====================
+Videoposnetki
 [
   {
     video_id: 'v01',
@@ -100,8 +97,7 @@
     opis: 'Dokumentarni potopis po Gorici in Novi Gorici ob Evropski prestolnici kulture: goriški grad, stolnica, Travnik, slovenska prisotnost v Gorici, Kostanjevica z grobnico Burbonov in Ravnikarjeva zasnova Nove Gorice.'
   }
 ]
-
-==================== 5.1 Najpogostejše leme (vsebinske besedne vrste) ====================
+Najpogostejše leme
 [
   {
     video_id: 'v01',
@@ -284,8 +280,7 @@
     ]
   }
 ]
-
-==================== 5.1b Top 10 po besednih vrstah ====================
+Top 10 po besednih vrstah
 [
   {
     video_id: 'v01',
@@ -544,8 +539,7 @@
     ]
   }
 ]
-
-==================== 5.2 Top 10 TF-IDF za vsak video ====================
+Top 10 TF-IDF
 [
   {
     kljucne: [
@@ -568,7 +562,7 @@
         TF_IDF: 0.00994
       },
       {
-        lema: 'poslanski',
+        lema: 'igra',
         n: 4,
         DF: 1,
         TF_IDF: 0.00796
@@ -580,7 +574,7 @@
         TF_IDF: 0.00796
       },
       {
-        lema: 'saška',
+        lema: 'poslanski',
         n: 4,
         DF: 1,
         TF_IDF: 0.00796
@@ -592,7 +586,7 @@
         TF_IDF: 0.00796
       },
       {
-        lema: 'igra',
+        lema: 'saška',
         n: 4,
         DF: 1,
         TF_IDF: 0.00796
@@ -604,7 +598,7 @@
         TF_IDF: 0.00796
       },
       {
-        lema: 'članica',
+        lema: 'afd',
         n: 3,
         DF: 1,
         TF_IDF: 0.00597
@@ -621,7 +615,7 @@
         TF_IDF: 0.0162
       },
       {
-        lema: 'zemljevid',
+        lema: 'floriančič',
         n: 5,
         DF: 1,
         TF_IDF: 0.01157
@@ -633,16 +627,10 @@
         TF_IDF: 0.01157
       },
       {
-        lema: 'floriančič',
+        lema: 'zemljevid',
         n: 5,
         DF: 1,
         TF_IDF: 0.01157
-      },
-      {
-        lema: 'vreme',
-        n: 4,
-        DF: 1,
-        TF_IDF: 0.00926
       },
       {
         lema: 'izraelski',
@@ -651,7 +639,19 @@
         TF_IDF: 0.00926
       },
       {
-        lema: 'čakati',
+        lema: 'vreme',
+        n: 4,
+        DF: 1,
+        TF_IDF: 0.00926
+      },
+      {
+        lema: 'mreža',
+        n: 3,
+        DF: 1,
+        TF_IDF: 0.00694
+      },
+      {
+        lema: 'temperatura',
         n: 3,
         DF: 1,
         TF_IDF: 0.00694
@@ -663,13 +663,7 @@
         TF_IDF: 0.00694
       },
       {
-        lema: 'mreža',
-        n: 3,
-        DF: 1,
-        TF_IDF: 0.00694
-      },
-      {
-        lema: 'temperatura',
+        lema: 'čakati',
         n: 3,
         DF: 1,
         TF_IDF: 0.00694
@@ -716,13 +710,13 @@
         TF_IDF: 0.00629
       },
       {
-        lema: 'konj',
+        lema: 'cerkven',
         n: 6,
         DF: 1,
         TF_IDF: 0.00581
       },
       {
-        lema: 'cerkven',
+        lema: 'konj',
         n: 6,
         DF: 1,
         TF_IDF: 0.00581
@@ -734,9 +728,9 @@
         TF_IDF: 0.00581
       },
       {
-        lema: 'grad',
-        n: 10,
-        DF: 2,
+        lema: 'gotika',
+        n: 5,
+        DF: 1,
         TF_IDF: 0.00484
       }
     ],
@@ -775,13 +769,13 @@
         TF_IDF: 0.00602
       },
       {
-        lema: 'vojna',
+        lema: 'stoletje',
         n: 20,
         DF: 2,
         TF_IDF: 0.00492
       },
       {
-        lema: 'stoletje',
+        lema: 'vojna',
         n: 20,
         DF: 2,
         TF_IDF: 0.00492
@@ -793,44 +787,43 @@
         TF_IDF: 0.00442
       },
       {
-        lema: 'trg',
-        n: 16,
-        DF: 2,
-        TF_IDF: 0.00393
-      },
-      {
         lema: 'slovenec',
         n: 8,
         DF: 1,
+        TF_IDF: 0.00393
+      },
+      {
+        lema: 'trg',
+        n: 16,
+        DF: 2,
         TF_IDF: 0.00393
       }
     ],
     video_id: 'v04'
   }
 ]
-
-==================== 5.2b Prekrivanje top10 pogostosti in top10 TF-IDF ====================
+Primerjava pogostosti in TF-IDF
 [
   {
     video_id: 'v01',
     v_obeh: [
       'deželjen',
       'igra',
+      'magdeburg',
       'nasilje',
+      'poslanski',
       'predsednik',
-      'saška',
-      'stranka',
-      'zigmund'
+      'stranka'
     ],
     samo_pogostost: [
-      'nov',
       'drug',
-      'morati'
+      'morati',
+      'nov'
     ],
     samo_tfidf: [
-      'magdeburg',
-      'poslanski',
-      'članica'
+      'saška',
+      'zigmund',
+      'afd'
     ]
   },
   {
@@ -843,17 +836,17 @@
     ],
     samo_pogostost: [
       'nov',
-      'načrt',
-      'vlada',
       'dom',
+      'načrt',
       'priložnost',
-      'svet'
+      'svet',
+      'vlada'
     ],
     samo_tfidf: [
       'izraelski',
       'vreme',
-      'temperatura',
       'mreža',
+      'temperatura',
       'trening',
       'čakati'
     ]
@@ -861,24 +854,25 @@
   {
     video_id: 'v03',
     v_obeh: [
-      'grad',
       'kartuzija',
       'konica',
+      'koniški',
       'star',
-      'stoletje',
-      'žički'
+      'stoletje'
     ],
     samo_pogostost: [
       'mesto',
       'slovenski',
       'velik',
+      'grad',
       'prostor'
     ],
     samo_tfidf: [
-      'koniški',
+      'žički',
       'cerkven',
       'konj',
-      'konjica'
+      'konjica',
+      'gotika'
     ]
   },
   {
@@ -907,29 +901,29 @@
     ]
   }
 ]
-
-==================== 5.3 Predlog tem (presek top 20 TF-IDF lem s tematskim slovarjem) ====================
+Predlog tem
 [
   {
     predlog: [
+      {
+        tema: 'mednarodni odnosi in vojna',
+        zadetki: [
+          'ameriški',
+          'kijev',
+          'moskva',
+          'napad',
+          'nemčija',
+          'obveščevalen'
+        ],
+        st_zadetkov: 6
+      },
       {
         tema: 'politika',
         zadetki: [
           'deželjen',
           'poslanski',
           'predsednik',
-          'stranka',
-          'članica'
-        ],
-        st_zadetkov: 5
-      },
-      {
-        tema: 'mednarodni odnosi in vojna',
-        zadetki: [
-          'ameriški',
-          'kijev',
-          'napad',
-          'ukrajinski'
+          'stranka'
         ],
         st_zadetkov: 4
       },
@@ -937,9 +931,10 @@
         tema: 'gledališče in likovna umetnost',
         zadetki: [
           'kamera',
-          'nasilje'
+          'nasilje',
+          'oder'
         ],
-        st_zadetkov: 2
+        st_zadetkov: 3
       },
       {
         tema: 'šport',
@@ -963,10 +958,10 @@
         st_zadetkov: 3
       },
       {
-        tema: 'šport',
+        tema: 'kulturna dediščina in zgodovina',
         zadetki: [
-          'tekma',
-          'trening'
+          'floriančič',
+          'zemljevid'
         ],
         st_zadetkov: 2
       },
@@ -979,24 +974,24 @@
         st_zadetkov: 2
       },
       {
-        tema: 'kulturna dediščina in zgodovina',
+        tema: 'šport',
         zadetki: [
-          'floriančič',
-          'zemljevid'
+          'ekipen',
+          'trening'
         ],
         st_zadetkov: 2
-      },
-      {
-        tema: 'politika',
-        zadetki: [
-          'vlada'
-        ],
-        st_zadetkov: 1
       },
       {
         tema: 'mednarodni odnosi in vojna',
         zadetki: [
           'izraelski'
+        ],
+        st_zadetkov: 1
+      },
+      {
+        tema: 'politika',
+        zadetki: [
+          'vlada'
         ],
         st_zadetkov: 1
       }
@@ -1094,515 +1089,34 @@
     video_id: 'v04'
   }
 ]
-
-==================== 6. Zbirka analize ====================
+Analize
 [
   {
     video_id: 'v01',
-    datum_analize: ISODate('2026-12-13T22:00:07.479Z'),
     kljucne_besede: [
       {
         beseda: 'stranka',
-        ocena: 0.01989,
-        TF: 0.01435,
-        IDF: 1.38629,
-        pojavitve: 10
+        ocena: 0.0199
       },
       {
         beseda: 'deželjen',
-        ocena: 0.00994,
-        TF: 0.00717,
-        IDF: 1.38629,
-        pojavitve: 5
+        ocena: 0.0099
       },
       {
         beseda: 'nasilje',
-        ocena: 0.00994,
-        TF: 0.00717,
-        IDF: 1.38629,
-        pojavitve: 5
-      },
-      {
-        beseda: 'poslanski',
-        ocena: 0.00796,
-        TF: 0.00574,
-        IDF: 1.38629,
-        pojavitve: 4
-      },
-      {
-        beseda: 'magdeburg',
-        ocena: 0.00796,
-        TF: 0.00574,
-        IDF: 1.38629,
-        pojavitve: 4
-      },
-      {
-        beseda: 'saška',
-        ocena: 0.00796,
-        TF: 0.00574,
-        IDF: 1.38629,
-        pojavitve: 4
-      },
-      {
-        beseda: 'predsednik',
-        ocena: 0.00796,
-        TF: 0.00574,
-        IDF: 1.38629,
-        pojavitve: 4
-      },
-      {
-        beseda: 'igra',
-        ocena: 0.00796,
-        TF: 0.00574,
-        IDF: 1.38629,
-        pojavitve: 4
-      },
-      {
-        beseda: 'zigmund',
-        ocena: 0.00796,
-        TF: 0.00574,
-        IDF: 1.38629,
-        pojavitve: 4
-      },
-      {
-        beseda: 'članica',
-        ocena: 0.00597,
-        TF: 0.0043,
-        IDF: 1.38629,
-        pojavitve: 3
+        ocena: 0.0099
       }
     ],
     metoda: 'TF-IDF',
-    najpogostejse_besede: [
-      {
-        beseda: 'stranka',
-        stevilo: 10
-      },
-      {
-        beseda: 'deželjen',
-        stevilo: 5
-      },
-      {
-        beseda: 'drug',
-        stevilo: 5
-      },
-      {
-        beseda: 'morati',
-        stevilo: 5
-      },
-      {
-        beseda: 'nasilje',
-        stevilo: 5
-      },
-      {
-        beseda: 'nov',
-        stevilo: 5
-      },
-      {
-        beseda: 'igra',
-        stevilo: 4
-      },
-      {
-        beseda: 'magdeburg',
-        stevilo: 4
-      },
-      {
-        beseda: 'poslanski',
-        stevilo: 4
-      },
-      {
-        beseda: 'predsednik',
-        stevilo: 4
-      }
-    ],
     teme: [
       'politika',
       'mednarodni odnosi in vojna',
       'šport',
       'gledališče in likovna umetnost'
-    ],
-    utemeljitev_tem: "Leme stranka, deželjen, poslanski, predsednik, Magdeburg, Zigmund kažejo na volitve v Saški-Anhaltu (politika); Rusija, Moskva, Kijev, ukrajinski, obveščevalen, ameriški na odnose Rusija–Evropa–ZDA; polčas in igra na rokometno tekmo; oder, kamera in nasilje na gledališko predstavo Changes. Samodejni predlog je spregledal gledališče, ker ima lema 'igra' dvojni pomen."
-  },
-  {
-    video_id: 'v02',
-    datum_analize: ISODate('2026-12-13T22:00:07.479Z'),
-    kljucne_besede: [
-      {
-        beseda: 'hospic',
-        ocena: 0.0162,
-        TF: 0.01169,
-        IDF: 1.38629,
-        pojavitve: 7
-      },
-      {
-        beseda: 'zemljevid',
-        ocena: 0.01157,
-        TF: 0.00835,
-        IDF: 1.38629,
-        pojavitve: 5
-      },
-      {
-        beseda: 'palijativen',
-        ocena: 0.01157,
-        TF: 0.00835,
-        IDF: 1.38629,
-        pojavitve: 5
-      },
-      {
-        beseda: 'floriančič',
-        ocena: 0.01157,
-        TF: 0.00835,
-        IDF: 1.38629,
-        pojavitve: 5
-      },
-      {
-        beseda: 'vreme',
-        ocena: 0.00926,
-        TF: 0.00668,
-        IDF: 1.38629,
-        pojavitve: 4
-      },
-      {
-        beseda: 'izraelski',
-        ocena: 0.00926,
-        TF: 0.00668,
-        IDF: 1.38629,
-        pojavitve: 4
-      },
-      {
-        beseda: 'čakati',
-        ocena: 0.00694,
-        TF: 0.00501,
-        IDF: 1.38629,
-        pojavitve: 3
-      },
-      {
-        beseda: 'trening',
-        ocena: 0.00694,
-        TF: 0.00501,
-        IDF: 1.38629,
-        pojavitve: 3
-      },
-      {
-        beseda: 'mreža',
-        ocena: 0.00694,
-        TF: 0.00501,
-        IDF: 1.38629,
-        pojavitve: 3
-      },
-      {
-        beseda: 'temperatura',
-        ocena: 0.00694,
-        TF: 0.00501,
-        IDF: 1.38629,
-        pojavitve: 3
-      }
-    ],
-    metoda: 'TF-IDF',
-    najpogostejse_besede: [
-      {
-        beseda: 'hospic',
-        stevilo: 7
-      },
-      {
-        beseda: 'nov',
-        stevilo: 6
-      },
-      {
-        beseda: 'dom',
-        stevilo: 5
-      },
-      {
-        beseda: 'floriančič',
-        stevilo: 5
-      },
-      {
-        beseda: 'načrt',
-        stevilo: 5
-      },
-      {
-        beseda: 'palijativen',
-        stevilo: 5
-      },
-      {
-        beseda: 'priložnost',
-        stevilo: 5
-      },
-      {
-        beseda: 'svet',
-        stevilo: 5
-      },
-      {
-        beseda: 'vlada',
-        stevilo: 5
-      },
-      {
-        beseda: 'zemljevid',
-        stevilo: 5
-      }
-    ],
-    teme: [
-      'zdravstvo in socialna oskrba',
-      'vreme',
-      'mednarodni odnosi in vojna',
-      'kulturna dediščina in zgodovina',
-      'šport'
-    ],
-    utemeljitev_tem: 'Hospic, palijativen, mreža in oskrba opisujejo prispevek o hiši Hospic; vreme in temperatura vremensko napoved; izraelski (premier Eisenkot) mednarodno novico; Floriančič in zemljevid prispevek o kartografski dediščini; trening, tekma in ekipen smučarske skoke. Poročila so tematsko razpršena, zato imajo več tem.'
-  },
-  {
-    video_id: 'v03',
-    datum_analize: ISODate('2026-12-13T22:00:07.479Z'),
-    kljucne_besede: [
-      {
-        beseda: 'kartuzija',
-        ocena: 0.01452,
-        TF: 0.01047,
-        IDF: 1.38629,
-        pojavitve: 15
-      },
-      {
-        beseda: 'konica',
-        ocena: 0.01452,
-        TF: 0.01047,
-        IDF: 1.38629,
-        pojavitve: 15
-      },
-      {
-        beseda: 'koniški',
-        ocena: 0.00968,
-        TF: 0.00698,
-        IDF: 1.38629,
-        pojavitve: 10
-      },
-      {
-        beseda: 'žički',
-        ocena: 0.00968,
-        TF: 0.00698,
-        IDF: 1.38629,
-        pojavitve: 10
-      },
-      {
-        beseda: 'stoletje',
-        ocena: 0.00871,
-        TF: 0.01257,
-        IDF: 0.69315,
-        pojavitve: 18
-      },
-      {
-        beseda: 'star',
-        ocena: 0.00629,
-        TF: 0.00908,
-        IDF: 0.69315,
-        pojavitve: 13
-      },
-      {
-        beseda: 'konj',
-        ocena: 0.00581,
-        TF: 0.00419,
-        IDF: 1.38629,
-        pojavitve: 6
-      },
-      {
-        beseda: 'cerkven',
-        ocena: 0.00581,
-        TF: 0.00419,
-        IDF: 1.38629,
-        pojavitve: 6
-      },
-      {
-        beseda: 'konjica',
-        ocena: 0.00581,
-        TF: 0.00419,
-        IDF: 1.38629,
-        pojavitve: 6
-      },
-      {
-        beseda: 'grad',
-        ocena: 0.00484,
-        TF: 0.00698,
-        IDF: 0.69315,
-        pojavitve: 10
-      }
-    ],
-    metoda: 'TF-IDF',
-    najpogostejse_besede: [
-      {
-        beseda: 'stoletje',
-        stevilo: 18
-      },
-      {
-        beseda: 'mesto',
-        stevilo: 17
-      },
-      {
-        beseda: 'slovenski',
-        stevilo: 16
-      },
-      {
-        beseda: 'kartuzija',
-        stevilo: 15
-      },
-      {
-        beseda: 'konica',
-        stevilo: 15
-      },
-      {
-        beseda: 'star',
-        stevilo: 13
-      },
-      {
-        beseda: 'velik',
-        stevilo: 12
-      },
-      {
-        beseda: 'grad',
-        stevilo: 10
-      },
-      {
-        beseda: 'koniški',
-        stevilo: 10
-      },
-      {
-        beseda: 'prostor',
-        stevilo: 10
-      }
-    ],
-    teme: [
-      'kulturna dediščina in zgodovina',
-      'sakralna arhitektura in religija',
-      'mesto in urbanizem'
-    ],
-    utemeljitev_tem: 'Konica/koniški, stoletje, star, grad, gotika, jedro kažejo na zgodovinski potopis po Slovenskih Konjicah; kartuzija, žički, samostan, cerkev, cerkven na sakralno dediščino (Žička kartuzija, cerkev sv. Jurija). Konj/kon se nanaša na mestni grb in legendo.'
-  },
-  {
-    video_id: 'v04',
-    datum_analize: ISODate('2026-12-13T22:00:07.479Z'),
-    kljucne_besede: [
-      {
-        beseda: 'gorica',
-        ocena: 0.03245,
-        TF: 0.0234,
-        IDF: 1.38629,
-        pojavitve: 66
-      },
-      {
-        beseda: 'goriški',
-        ocena: 0.01524,
-        TF: 0.01099,
-        IDF: 1.38629,
-        pojavitve: 31
-      },
-      {
-        beseda: 'meja',
-        ocena: 0.00836,
-        TF: 0.00603,
-        IDF: 1.38629,
-        pojavitve: 17
-      },
-      {
-        beseda: 'stavba',
-        ocena: 0.00614,
-        TF: 0.00887,
-        IDF: 0.69315,
-        pojavitve: 25
-      },
-      {
-        beseda: 'mesto',
-        ocena: 0.00602,
-        TF: 0.02092,
-        IDF: 0.28768,
-        pojavitve: 59
-      },
-      {
-        beseda: 'vojna',
-        ocena: 0.00492,
-        TF: 0.00709,
-        IDF: 0.69315,
-        pojavitve: 20
-      },
-      {
-        beseda: 'stoletje',
-        ocena: 0.00492,
-        TF: 0.00709,
-        IDF: 0.69315,
-        pojavitve: 20
-      },
-      {
-        beseda: 'likoven',
-        ocena: 0.00442,
-        TF: 0.00319,
-        IDF: 1.38629,
-        pojavitve: 9
-      },
-      {
-        beseda: 'trg',
-        ocena: 0.00393,
-        TF: 0.00567,
-        IDF: 0.69315,
-        pojavitve: 16
-      },
-      {
-        beseda: 'slovenec',
-        ocena: 0.00393,
-        TF: 0.00284,
-        IDF: 1.38629,
-        pojavitve: 8
-      }
-    ],
-    metoda: 'TF-IDF',
-    najpogostejse_besede: [
-      {
-        beseda: 'gorica',
-        stevilo: 66
-      },
-      {
-        beseda: 'mesto',
-        stevilo: 59
-      },
-      {
-        beseda: 'leto',
-        stevilo: 53
-      },
-      {
-        beseda: 'nov',
-        stevilo: 47
-      },
-      {
-        beseda: 'goriški',
-        stevilo: 31
-      },
-      {
-        beseda: 'slovenski',
-        stevilo: 31
-      },
-      {
-        beseda: 'prvi',
-        stevilo: 28
-      },
-      {
-        beseda: 'prostor',
-        stevilo: 26
-      },
-      {
-        beseda: 'stavba',
-        stevilo: 25
-      },
-      {
-        beseda: 'drug',
-        stevilo: 24
-      }
-    ],
-    teme: [
-      'meja in slovenska manjšina',
-      'mesto in urbanizem',
-      'kulturna dediščina in zgodovina'
-    ],
-    utemeljitev_tem: 'Gorica, goriški, meja, slovenec, italijanski kažejo na življenje ob državni meji in slovensko prisotnost v Gorici; stavba, mesto, trg, blok, urbanističen, zasnova na nastanek Nove Gorice (Ravnikar); stoletje, vojna, likoven, Kostanjevica na zgodovino in umetnostno dediščino.'
+    ]
   }
 ]
-
-==================== 6b. Posodobljena zbirka videoposnetki ====================
+Videoposnetki s temami
 [
   {
     video_id: 'v01',
@@ -1617,13 +1131,13 @@
       'stranka',
       'deželjen',
       'nasilje',
-      'poslanski',
-      'magdeburg',
-      'saška',
-      'predsednik',
       'igra',
+      'magdeburg',
+      'poslanski',
+      'predsednik',
+      'saška',
       'zigmund',
-      'članica'
+      'afd'
     ],
     teme: [
       'politika',
@@ -1643,15 +1157,15 @@
     opis: 'Jutranja TV poročila: vremenska napoved za konec tedna, novi izraelski premier Gadi Eisenkot, hiša Hospic na Sveti Gori, monografija o Floriančičevem zemljevidu Kranjske in smučarski skoki v Titisee-Neustadtu.',
     kljucne_besede: [
       'hospic',
-      'zemljevid',
-      'palijativen',
       'floriančič',
-      'vreme',
+      'palijativen',
+      'zemljevid',
       'izraelski',
-      'čakati',
-      'trening',
+      'vreme',
       'mreža',
-      'temperatura'
+      'temperatura',
+      'trening',
+      'čakati'
     ],
     teme: [
       'zdravstvo in socialna oskrba',
@@ -1677,10 +1191,10 @@
       'žički',
       'stoletje',
       'star',
-      'konj',
       'cerkven',
+      'konj',
       'konjica',
-      'grad'
+      'gotika'
     ],
     teme: [
       'kulturna dediščina in zgodovina',
@@ -1703,11 +1217,11 @@
       'meja',
       'stavba',
       'mesto',
-      'vojna',
       'stoletje',
+      'vojna',
       'likoven',
-      'trg',
-      'slovenec'
+      'slovenec',
+      'trg'
     ],
     teme: [
       'meja in slovenska manjšina',
@@ -1716,25 +1230,24 @@
     ]
   }
 ]
-
-==================== 5.4.1 Struktura besednih vrst (%) ====================
+Besedne vrste
 [
   {
     skupaj: 791,
     video_id: 'v01',
     delezi: {
-      CCONJ: 0.4,
-      ADV: 4.6,
-      ADP: 2.1,
-      DET: 1.3,
-      VERB: 15.7,
       SCONJ: 2.8,
+      PRON: 0.1,
+      VERB: 15.7,
       ADJ: 19.3,
-      NOUN: 41.3,
       PROPN: 11.8,
-      PART: 0.5,
+      ADP: 2.1,
+      ADV: 4.6,
+      DET: 1.3,
+      NOUN: 41.3,
+      CCONJ: 0.4,
       INTJ: 0.1,
-      PRON: 0.1
+      PART: 0.5
     },
     NOUN_VERB: 2.64,
     ADJ_NOUN: 0.47
@@ -1743,17 +1256,17 @@
     skupaj: 702,
     video_id: 'v02',
     delezi: {
-      PRON: 0.1,
-      ADP: 2.1,
-      SCONJ: 3.7,
-      PROPN: 8.1,
-      CCONJ: 0.4,
-      DET: 2,
-      VERB: 13,
-      NOUN: 40.6,
-      ADJ: 23.6,
       PART: 0.6,
-      ADV: 5.7
+      ADJ: 23.6,
+      VERB: 13,
+      PROPN: 8.1,
+      ADP: 2.1,
+      DET: 2,
+      NOUN: 40.6,
+      CCONJ: 0.4,
+      SCONJ: 3.7,
+      ADV: 5.7,
+      PRON: 0.1
     },
     NOUN_VERB: 3.13,
     ADJ_NOUN: 0.58
@@ -1762,18 +1275,18 @@
     skupaj: 1598,
     video_id: 'v03',
     delezi: {
+      PRON: 0.3,
+      PROPN: 4.7,
       ADJ: 28.5,
       ADV: 3.4,
-      NOUN: 43.9,
       INTJ: 0.1,
       ADP: 3,
-      CCONJ: 0.8,
       VERB: 12.5,
-      PART: 0.5,
-      SCONJ: 0.9,
-      PRON: 0.3,
       DET: 1.4,
-      PROPN: 4.7
+      SCONJ: 0.9,
+      CCONJ: 0.8,
+      NOUN: 43.9,
+      PART: 0.5
     },
     NOUN_VERB: 3.51,
     ADJ_NOUN: 0.65
@@ -1782,25 +1295,24 @@
     skupaj: 3071,
     video_id: 'v04',
     delezi: {
-      ADP: 2,
-      CCONJ: 0.6,
-      PART: 0.4,
-      ADJ: 27.8,
-      DET: 0.7,
-      INTJ: 0,
       ADV: 3.5,
-      SCONJ: 1,
       PRON: 0,
       PROPN: 10.6,
-      NOUN: 41.4,
-      VERB: 12
+      CCONJ: 0.6,
+      ADJ: 27.8,
+      ADP: 2,
+      PART: 0.4,
+      DET: 0.7,
+      SCONJ: 1,
+      VERB: 12,
+      INTJ: 0,
+      NOUN: 41.4
     },
     NOUN_VERB: 3.45,
     ADJ_NOUN: 0.67
   }
 ]
-
-==================== 5.4.2a Dolžina stavkov po videih ====================
+Dolžina stavkov
 [
   {
     st_stavkov: 82,
@@ -1839,8 +1351,7 @@
     std: 7.62
   }
 ]
-
-==================== 5.4.2b Dolžina stavkov po vrsti videa ====================
+Dolžina stavkov po vrsti
 [
   {
     st_stavkov: 161,
@@ -1855,8 +1366,7 @@
     delez_dolgih_pct: 10.5
   }
 ]
-
-==================== 5.4.2c Povprečna dolžina besed po vrsti ====================
+Dolžina besed
 [
   {
     vrsta: 'poročilo',
@@ -1867,8 +1377,7 @@
     povp_dolzina: 6.95
   }
 ]
-
-==================== 5.4.2d Različne leme na 100 besed ====================
+Različne leme na 100 besed
 [
   {
     besed: 791,
@@ -1895,8 +1404,7 @@
     lem_na_100: 47.4
   }
 ]
-
-==================== 5.4.3 Podobnost besedišča med pari videov (Jaccard) ====================
+Podobnost besedišča
 [
   {
     skupne: 294,
@@ -1935,8 +1443,7 @@
     jaccard: 0.049
   }
 ]
-
-==================== 5.4.3b Besede v istem stavku kot 'slovenski' ====================
+Besede ob lemi slovenski
 [
   {
     _id: 'leto',
@@ -1999,8 +1506,7 @@
     stevilo: 4
   }
 ]
-
-==================== 7.1 Leme, prisotne v vseh videih ====================
+Skupne leme
 [
   {
     skupaj: 65,
@@ -2104,22 +1610,22 @@
   },
   {
     skupaj: 15,
-    lema: 'čas',
-    po_videih: {
-      v01: 2,
-      v02: 3,
-      v03: 8,
-      v04: 2
-    }
-  },
-  {
-    skupaj: 15,
     lema: 'konec',
     po_videih: {
       v01: 3,
       v02: 2,
       v03: 3,
       v04: 7
+    }
+  },
+  {
+    skupaj: 15,
+    lema: 'čas',
+    po_videih: {
+      v01: 2,
+      v02: 3,
+      v03: 8,
+      v04: 2
     }
   },
   {
@@ -2153,74 +1659,72 @@
     }
   }
 ]
-
-==================== 7.2 Ključne besede, značilne samo za posamezen video ====================
+Značilne ključne besede
 [
   {
     samo_tu: [
       'igra',
-      'stranka',
-      'nasilje',
-      'saška',
       'magdeburg',
-      'predsednik',
-      'članica',
+      'stranka',
+      'saška',
+      'poslanski',
       'deželjen',
+      'afd',
       'zigmund',
-      'poslanski'
+      'nasilje',
+      'predsednik'
     ],
     video_id: 'v01',
     stevilo: 10
   },
   {
     samo_tu: [
-      'trening',
-      'izraelski',
-      'hospic',
-      'zemljevid',
-      'floriančič',
-      'mreža',
-      'palijativen',
-      'temperatura',
       'vreme',
-      'čakati'
+      'hospic',
+      'mreža',
+      'izraelski',
+      'temperatura',
+      'floriančič',
+      'trening',
+      'zemljevid',
+      'čakati',
+      'palijativen'
     ],
     video_id: 'v02',
     stevilo: 10
   },
   {
     samo_tu: [
-      'žički',
-      'kartuzija',
-      'koniški',
-      'cerkven',
       'star',
-      'konj',
-      'grad',
+      'gotika',
+      'kartuzija',
+      'cerkven',
+      'žički',
       'konica',
-      'konjica'
+      'konjica',
+      'koniški',
+      'konj'
     ],
     video_id: 'v03',
     stevilo: 9
   },
   {
     samo_tu: [
-      'gorica',
-      'trg',
-      'goriški',
-      'vojna',
-      'stavba',
-      'likoven',
-      'mesto',
       'meja',
-      'slovenec'
+      'gorica',
+      'vojna',
+      'goriški',
+      'trg',
+      'slovenec',
+      'likoven',
+      'stavba',
+      'mesto'
     ],
     video_id: 'v04',
     stevilo: 9
   }
 ]
-
-==================== 7.3 Skupne ključne besede med pari videov ====================
+Skupne ključne besede
 [
   {
     par: 'v03 – v04',
@@ -2228,6 +1732,21 @@
       'stoletje'
     ],
     stevilo: 1
+  },
+  {
+    par: 'v01 – v02',
+    skupne: [],
+    stevilo: 0
+  },
+  {
+    par: 'v01 – v03',
+    skupne: [],
+    stevilo: 0
+  },
+  {
+    par: 'v01 – v04',
+    skupne: [],
+    stevilo: 0
   },
   {
     par: 'v02 – v03',
@@ -2238,104 +1757,14 @@
     par: 'v02 – v04',
     skupne: [],
     stevilo: 0
-  },
-  {
-    par: 'v01 – v03',
-    skupne: [],
-    stevilo: 0
-  },
-  {
-    par: 'v01 – v02',
-    skupne: [],
-    stevilo: 0
-  },
-  {
-    par: 'v01 – v04',
-    skupne: [],
-    stevilo: 0
   }
 ]
-
-==================== 7.4 Teme po vrsti videa ====================
+Teme po vrsti videa
 [
   {
     teme: [
       {
-        tema: 'politika',
-        videi: [
-          'v01'
-        ],
-        st: 1
-      },
-      {
-        tema: 'šport',
-        videi: [
-          'v01',
-          'v02'
-        ],
-        st: 2
-      },
-      {
-        tema: 'gledališče in likovna umetnost',
-        videi: [
-          'v01'
-        ],
-        st: 1
-      },
-      {
-        tema: 'zdravstvo in socialna oskrba',
-        videi: [
-          'v02'
-        ],
-        st: 1
-      },
-      {
-        tema: 'mednarodni odnosi in vojna',
-        videi: [
-          'v01',
-          'v02'
-        ],
-        st: 2
-      },
-      {
-        tema: 'vreme',
-        videi: [
-          'v02'
-        ],
-        st: 1
-      },
-      {
-        tema: 'kulturna dediščina in zgodovina',
-        videi: [
-          'v02'
-        ],
-        st: 1
-      }
-    ],
-    vrsta: 'poročilo',
-    skupne_vsem_videom_vrste: [
-      {
-        tema: 'šport',
-        videi: [
-          'v01',
-          'v02'
-        ],
-        st: 2
-      },
-      {
-        tema: 'mednarodni odnosi in vojna',
-        videi: [
-          'v01',
-          'v02'
-        ],
-        st: 2
-      }
-    ]
-  },
-  {
-    teme: [
-      {
-        tema: 'kulturna dediščina in zgodovina',
+        tema: 'mesto in urbanizem',
         videi: [
           'v03',
           'v04'
@@ -2357,7 +1786,7 @@
         st: 1
       },
       {
-        tema: 'mesto in urbanizem',
+        tema: 'kulturna dediščina in zgodovina',
         videi: [
           'v03',
           'v04'
@@ -2368,7 +1797,7 @@
     vrsta: 'dokumentarni film',
     skupne_vsem_videom_vrste: [
       {
-        tema: 'kulturna dediščina in zgodovina',
+        tema: 'mesto in urbanizem',
         videi: [
           'v03',
           'v04'
@@ -2376,7 +1805,7 @@
         st: 2
       },
       {
-        tema: 'mesto in urbanizem',
+        tema: 'kulturna dediščina in zgodovina',
         videi: [
           'v03',
           'v04'
@@ -2384,10 +1813,83 @@
         st: 2
       }
     ]
+  },
+  {
+    teme: [
+      {
+        tema: 'kulturna dediščina in zgodovina',
+        videi: [
+          'v02'
+        ],
+        st: 1
+      },
+      {
+        tema: 'vreme',
+        videi: [
+          'v02'
+        ],
+        st: 1
+      },
+      {
+        tema: 'zdravstvo in socialna oskrba',
+        videi: [
+          'v02'
+        ],
+        st: 1
+      },
+      {
+        tema: 'gledališče in likovna umetnost',
+        videi: [
+          'v01'
+        ],
+        st: 1
+      },
+      {
+        tema: 'mednarodni odnosi in vojna',
+        videi: [
+          'v01',
+          'v02'
+        ],
+        st: 2
+      },
+      {
+        tema: 'politika',
+        videi: [
+          'v01'
+        ],
+        st: 1
+      },
+      {
+        tema: 'šport',
+        videi: [
+          'v01',
+          'v02'
+        ],
+        st: 2
+      }
+    ],
+    vrsta: 'poročilo',
+    skupne_vsem_videom_vrste: [
+      {
+        tema: 'mednarodni odnosi in vojna',
+        videi: [
+          'v01',
+          'v02'
+        ],
+        st: 2
+      },
+      {
+        tema: 'šport',
+        videi: [
+          'v01',
+          'v02'
+        ],
+        st: 2
+      }
+    ]
   }
 ]
-
-==================== 7.5a Skupne leme obeh vrst (najpogostejše) ====================
+Skupne leme obeh vrst
 [
   {
     skupaj: 78,
@@ -2401,24 +1903,24 @@
     skupaj: 65,
     lema: 'leto',
     po_vrstah: {
-      'poročilo': 4,
-      'dokumentarni film': 61
+      'dokumentarni film': 61,
+      'poročilo': 4
     }
   },
   {
     skupaj: 64,
     lema: 'nov',
     po_vrstah: {
-      'dokumentarni film': 53,
-      'poročilo': 11
+      'poročilo': 11,
+      'dokumentarni film': 53
     }
   },
   {
     skupaj: 52,
     lema: 'slovenski',
     po_vrstah: {
-      'dokumentarni film': 47,
-      'poročilo': 5
+      'poročilo': 5,
+      'dokumentarni film': 47
     }
   },
   {
@@ -2433,16 +1935,16 @@
     skupaj: 40,
     lema: 'drug',
     po_vrstah: {
-      'dokumentarni film': 32,
-      'poročilo': 8
+      'poročilo': 8,
+      'dokumentarni film': 32
     }
   },
   {
     skupaj: 37,
     lema: 'prostor',
     po_vrstah: {
-      'poročilo': 1,
-      'dokumentarni film': 36
+      'dokumentarni film': 36,
+      'poročilo': 1
     }
   },
   {
@@ -2457,16 +1959,16 @@
     skupaj: 30,
     lema: 'pomemben',
     po_vrstah: {
-      'poročilo': 3,
-      'dokumentarni film': 27
+      'dokumentarni film': 27,
+      'poročilo': 3
     }
   },
   {
     skupaj: 30,
     lema: 'svet',
     po_vrstah: {
-      'poročilo': 6,
-      'dokumentarni film': 24
+      'dokumentarni film': 24,
+      'poročilo': 6
     }
   },
   {
@@ -2479,23 +1981,31 @@
   },
   {
     skupaj: 17,
-    lema: 'dobiti',
+    lema: 'del',
     po_vrstah: {
-      'dokumentarni film': 12,
-      'poročilo': 5
+      'poročilo': 2,
+      'dokumentarni film': 15
     }
   },
   {
     skupaj: 17,
-    lema: 'del',
+    lema: 'dobiti',
     po_vrstah: {
-      'dokumentarni film': 15,
-      'poročilo': 2
+      'poročilo': 5,
+      'dokumentarni film': 12
     }
   },
   {
     skupaj: 16,
     lema: 'glaven',
+    po_vrstah: {
+      'poročilo': 1,
+      'dokumentarni film': 15
+    }
+  },
+  {
+    skupaj: 16,
+    lema: 'obdobje',
     po_vrstah: {
       'dokumentarni film': 15,
       'poročilo': 1
@@ -2510,11 +2020,11 @@
     }
   },
   {
-    skupaj: 16,
-    lema: 'obdobje',
+    skupaj: 15,
+    lema: 'dom',
     po_vrstah: {
-      'dokumentarni film': 15,
-      'poročilo': 1
+      'dokumentarni film': 10,
+      'poročilo': 5
     }
   },
   {
@@ -2527,31 +2037,22 @@
   },
   {
     skupaj: 15,
-    lema: 'čas',
+    lema: 'različen',
     po_vrstah: {
-      'poročilo': 5,
-      'dokumentarni film': 10
+      'poročilo': 1,
+      'dokumentarni film': 14
     }
   },
   {
     skupaj: 15,
-    lema: 'življenje',
+    lema: 'reči',
     po_vrstah: {
-      'dokumentarni film': 14,
-      'poročilo': 1
-    }
-  },
-  {
-    skupaj: 15,
-    lema: 'dom',
-    po_vrstah: {
-      'poročilo': 5,
-      'dokumentarni film': 10
+      'poročilo': 2,
+      'dokumentarni film': 13
     }
   }
 ]
-
-==================== 7.5b Pogoste v eni vrsti, redke/odsotne v drugi ====================
+Razlike med vrstama
 [
   {
     znacilno_za_dokumentarce: [
@@ -2604,13 +2105,13 @@
         razlika: 6.82
       },
       {
-        lema: 'vojna',
+        lema: 'trg',
         porocilo_na_1000: 0,
         dokumentarec_na_1000: 5.41,
         razlika: 5.41
       },
       {
-        lema: 'trg',
+        lema: 'vojna',
         porocilo_na_1000: 0,
         dokumentarec_na_1000: 5.41,
         razlika: 5.41
@@ -2630,13 +2131,13 @@
         razlika: -6.94
       },
       {
-        lema: 'tekma',
+        lema: 'hospic',
         porocilo_na_1000: 5.4,
         dokumentarec_na_1000: 0,
         razlika: -5.4
       },
       {
-        lema: 'hospic',
+        lema: 'tekma',
         porocilo_na_1000: 5.4,
         dokumentarec_na_1000: 0,
         razlika: -5.4
@@ -2646,24 +2147,6 @@
         porocilo_na_1000: 4.63,
         dokumentarec_na_1000: 0,
         razlika: -4.63
-      },
-      {
-        lema: 'palijativen',
-        porocilo_na_1000: 3.86,
-        dokumentarec_na_1000: 0,
-        razlika: -3.86
-      },
-      {
-        lema: 'nasilje',
-        porocilo_na_1000: 3.86,
-        dokumentarec_na_1000: 0,
-        razlika: -3.86
-      },
-      {
-        lema: 'pričakovati',
-        porocilo_na_1000: 3.86,
-        dokumentarec_na_1000: 0,
-        razlika: -3.86
       },
       {
         lema: 'deželjen',
@@ -2676,18 +2159,35 @@
         porocilo_na_1000: 3.86,
         dokumentarec_na_1000: 0,
         razlika: -3.86
+      },
+      {
+        lema: 'floriančič',
+        porocilo_na_1000: 3.86,
+        dokumentarec_na_1000: 0,
+        razlika: -3.86
+      },
+      {
+        lema: 'nasilje',
+        porocilo_na_1000: 3.86,
+        dokumentarec_na_1000: 0,
+        razlika: -3.86
+      },
+      {
+        lema: 'palijativen',
+        porocilo_na_1000: 3.86,
+        dokumentarec_na_1000: 0,
+        razlika: -3.86
       }
     ]
   }
 ]
-
-==================== 7.6 Delež stavkov, ki vsebujejo vsaj eno ključno besedo ====================
+Pokritost stavkov
 [
   {
     video_id: 'v01',
     stavkov: 82,
-    s_kljucno_besedo: 26,
-    pokritost_pct: 31.7
+    s_kljucno_besedo: 25,
+    pokritost_pct: 30.5
   },
   {
     video_id: 'v02',
@@ -2698,8 +2198,8 @@
   {
     video_id: 'v03',
     stavkov: 174,
-    s_kljucno_besedo: 73,
-    pokritost_pct: 42
+    s_kljucno_besedo: 75,
+    pokritost_pct: 43.1
   },
   {
     video_id: 'v04',
@@ -2708,8 +2208,7 @@
     pokritost_pct: 49.7
   }
 ]
-
-==================== 8.1 Videi s temo 'kulturna dediščina in zgodovina' ====================
+Videi po temi
 [
   {
     video_id: 'v02',
@@ -2741,25 +2240,8 @@
     ]
   }
 ]
-
-==================== 8.2 Videi z vsaj eno od ključnih besed grad,cerkev,meja,vlada ====================
+Videi po ključnih besedah
 [
-  {
-    video_id: 'v03',
-    naslov: 'Mestne promenade: Slovenske Konjice',
-    kljucne_besede: [
-      'kartuzija',
-      'konica',
-      'koniški',
-      'žički',
-      'stoletje',
-      'star',
-      'konj',
-      'cerkven',
-      'konjica',
-      'grad'
-    ]
-  },
   {
     video_id: 'v04',
     naslov: 'Mestne promenade: Gorica in Nova Gorica',
@@ -2769,16 +2251,15 @@
       'meja',
       'stavba',
       'mesto',
-      'vojna',
       'stoletje',
+      'vojna',
       'likoven',
-      'trg',
-      'slovenec'
+      'slovenec',
+      'trg'
     ]
   }
 ]
-
-==================== 8.3 Videi s skupnimi ključnimi besedami z v03 ====================
+Podobni videi
 [
   {
     video_id: 'v03',
@@ -2794,8 +2275,7 @@
     ]
   }
 ]
-
-==================== 8.4 Tema 'kulturna dediščina in zgodovina' v obdobju 2026-11-01 – 2026-11-30 ====================
+Tema in obdobje
 [
   {
     video_id: 'v04',
@@ -2808,8 +2288,7 @@
     datum: '2026-11-24'
   }
 ]
-
-==================== 8.5 Dokumentarci s temo 'kulturna dediščina in zgodovina' ====================
+Vrsta in tema
 [
   {
     video_id: 'v03',
@@ -2832,15 +2311,14 @@
     ]
   }
 ]
-
-==================== 8.6 Rangiranje videov po pojavitvah iskanih lem v prepisu ====================
+Zadetki v prepisih
 [
   {
     zadetki: 34,
     najdene: [
+      'cerkev',
       'meja',
-      'grad',
-      'cerkev'
+      'grad'
     ],
     video_id: 'v04',
     naslov: 'Mestne promenade: Gorica in Nova Gorica'
@@ -2871,8 +2349,7 @@
     naslov: 'Poročila ob 9h (8. 12. 2026)'
   }
 ]
-
-==================== 8.7 Polnotekstno iskanje: 'grad cerkev meja vlada' ====================
+Iskanje po besedilu
 [
   {
     video_id: 'v04',
@@ -2882,8 +2359,6 @@
   {
     video_id: 'v03',
     naslov: 'Mestne promenade: Slovenske Konjice',
-    ocena: 2.14
+    ocena: 1.04
   }
 ]
-
-*** Konec skripte ***
