@@ -1,12 +1,5 @@
 """
 Lematizacija prepisov videoposnetkov s knjižnico CLASSLA.
-
-Na podlagi programa iz navodil, razširjeno tako, da:
-  * obdela vse štiri videoposnetke naenkrat (seznam VIDEI spodaj),
-  * iz besedila odstrani časovne oznake in številke vrstic (če je prepis izvožen iz SRT/CSV),
-  * za vsak video ustvari besede_vXX.json in stavki_vXX.json,
-  * ustvari tudi združeni datoteki besede.json in stavki.json (za en sam uvoz v MongoDB).
-
 Zagon (v aktiviranem virtualnem okolju, v mapi python/):
     pip install classla
     python lematizacija.py
@@ -17,12 +10,8 @@ from pathlib import Path
 
 import classla
 
-# ---------------------------------------------------------------------------
-# 1) NASTAVITVE – vpišite svoje datoteke in podatke o videih
-#    video_id naj bo povsod enak (male črke), npr. "v01" – tudi v zbirki videoposnetki!
-# ---------------------------------------------------------------------------
-MAPA_PREPISI = Path(__file__).parent.parent / "prepisi"     # tu so .txt datoteke
-MAPA_IZHOD = Path(__file__).parent.parent / "podatki"       # sem se zapišejo JSON-i
+MAPA_PREPISI = Path(__file__).parent.parent / "prepisi"     
+MAPA_IZHOD = Path(__file__).parent.parent / "podatki"    
 
 VIDEI = [
     # v01 – Poročila ob 9h (8. 12. 2026), v02 – Poročila ob 9h (11. 12. 2026)
@@ -33,7 +22,7 @@ VIDEI = [
     {"video_id": "v04", "datoteka": "v04.txt", "tip_teksta": "dokumentarni film", "vir": "RTV Slovenija"},
 ]
 
-# classla.download("sl")  # odkomentirajte SAMO ob prvem zagonu
+# classla.download("sl")  
 
 STOP_BESEDE = {
     "a", "ali", "ampak", "bi", "bil", "bila", "bile", "bili", "bilo", "biti", "blizu",
@@ -70,14 +59,14 @@ def ocisti(tekst: str) -> str:
     tekst = RE_SRT_CAS.sub(" ", tekst)
     tekst = RE_DEC_CAS.sub("", tekst)
     tekst = RE_ST_VRSTICE.sub("", tekst)
-    tekst = re.sub(r"<[^>]+>", " ", tekst)          # <i> ... </i>
+    tekst = re.sub(r"<[^>]+>", " ", tekst)       
     tekst = re.sub(r"\s+", " ", tekst)
     return tekst.strip()
 
 
 def obdelaj(nlp, video: dict):
     pot = MAPA_PREPISI / video["datoteka"]
-    tekst = ocisti(pot.read_text(encoding="utf-8-sig"))  # -sig odstrani morebiten BOM
+    tekst = ocisti(pot.read_text(encoding="utf-8-sig")) 
     doc = nlp(tekst)
 
     besede, stavki = [], []
